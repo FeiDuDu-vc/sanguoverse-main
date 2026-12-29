@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01-red-cliffs",
+    "title": "赤壁星火",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, epic night battle at the Red Cliffs on the Yangtze River, ancient Chinese wooden warships with crimson sails, a great chain bridge across the water, orange fire and towering smoke, a heroic strategist in white robes standing on the bow of the lead ship, full moon, teal and gold palette, 16-bit SNES JRPG background art, highly detailed pixel art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+    "width": 512,
+    "height": 512,
+    "seed": 170101,
+    "steps": 25,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  },
+  {
+    "id": "02-peach-gate",
+    "title": "桃园星门",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, ancient Chinese mountain fortress at dusk, peach blossom garden in full bloom, a luminous blue time portal ring in a stone courtyard, red lanterns, pagoda towers, travelers in ornate armor approaching the gate, floating islands and two moons in the sky, 16-bit SNES JRPG scene, vibrant teal magenta and gold palette, detailed pixel art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+    "width": 512,
+    "height": 512,
+    "seed": 170202,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  },
+  {
+    "id": "03-neon-changan",
+    "title": "霓虹长安",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, cyberpunk ancient Chinese city street at night in the rain, neon lit pagoda and red palace walls, holographic dragon sign, a time traveler in a red cloak riding a mechanical horse, wet cobblestones reflecting cyan and pink lights, 16-bit SNES JRPG background, detailed pixel art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+    "width": 512,
+    "height": 512,
+    "seed": 170303,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  },
+  {
+    "id": "04-guandao-general",
+    "title": "武圣·青龙",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "pixelsprite, full body pixel art sprite of a legendary Chinese general, long black beard, green dragon armor with gold trim, holding a guandao polearm, heroic stance, facing forward, white background, 16-bit SNES RPG boss sprite, clean silhouette, vibrant colors",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy, cropped, out of frame",
+    "width": 512,
+    "height": 512,
+    "seed": 170404,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  },
+  {
+    "id": "05-silver-general",
+    "title": "银甲女将",
+    "checkpoint": "DreamShaper_8_pruned.safetensors",
+    "loras": [
+      {
+        "name": "pixel-portrait-v1.safetensors",
+        "strength_model": 0.8,
+        "strength_clip": 0.8
+      }
+    ],
+    "positive": "portrait of a silver-armored Chinese general with a red cloak, snow covered mountain fortress, golden dawn, game art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed",
+    "width": 512,
+    "height": 768,
+    "seed": 170505,
+    "steps": 22,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 64,
+    "pixel_width": 64,
+    "pixel_height": 96
+  },
+  {
+    "id": "06-lantern-palace",
+    "title": "宫灯夜宴",
+    "checkpoint": "DreamShaper_8_pruned.safetensors",
+    "loras": [
+      {
+        "name": "pixelartredmond-15v.safetensors",
+        "strength_model": 0.8,
+        "strength_clip": 0.8
+      }
+    ],
+    "positive": "Pixel Art, PixArFK, detailed ancient Chinese palace banquet in a lantern-lit garden, ornate roof and red pillars, gold and jade, willow trees, lantern reflections in a pond, warm atmospheric night scene, game illustration",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+    "width": 512,
+    "height": 512,
+    "seed": 170606,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+]

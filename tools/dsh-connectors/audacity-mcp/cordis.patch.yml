@@ -1,0 +1,13 @@
+- insert:
+    - id: mcp-server-audacity
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: audacity
+        transport: stdio
+        command: 'C:\Users\33881\.dsh\mcp-servers\audacity-mcp\.venv\Scripts\audacity-mcp.exe'
+        env:
+          PYTHONUTF8: '1'
+        cwd: 'C:\Users\33881\.dsh\mcp-servers\audacity-mcp'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 300000
+        toolLoading: on-demand

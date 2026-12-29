@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pozhensuo",
+    "userName": "破阵槊",
+    "source": "0a/0afcf15f275159da84bb94ce9fa0fece192a6f12ceefa58fdd42151e4b2b1ead",
+    "sourceSize": [
+      964,
+      522
+    ],
+    "desc": "暗夜中红缨长柄破阵槊",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 53772,
+    "fit": "contain full image; blurred matching background fill",
+    "foregroundSize": [
+      720,
+      390
+    ]
+  },
+  {
+    "id": "tieqichongzhen",
+    "userName": "铁骑冲锋",
+    "source": "4a/4a21bfb07b8bb8f8be740067f5efc3e7f4f7e6844645e120d9b2f555e1c48808",
+    "sourceSize": [
+      904,
+      514
+    ],
+    "desc": "披甲骑手策马冲锋，手持长枪与红旗",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 66123,
+    "fit": "contain full image; blurred matching background fill",
+    "foregroundSize": [
+      720,
+      409
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Godot 编辑器 MCP",
+    "description": "通过 @coding-solo/godot-mcp stdio 服务连接本机 Godot 4.7.2 编辑器；工具按需加载为 mcp__godot__*。",
+    "detail": "docs/DETAIL.md"
+  }
+}

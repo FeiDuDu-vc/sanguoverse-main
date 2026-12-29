@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="500" viewBox="0 0 360 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24201c"/><stop offset=".5" stop-color="#120f0d"/><stop offset="1" stop-color="#050607"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c87d"/><stop offset=".45" stop-color="#a16a32"/><stop offset="1" stop-color="#4a2a11"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#80796c"/><stop offset="1" stop-color="#27231d"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ff9f4c" stop-opacity=".38"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
+    <pattern id="rivet" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#b79363" opacity=".55"/></pattern>
+  </defs>
+  <rect width="360" height="500" rx="24" fill="url(#bg)"/>
+  <rect x="12" y="12" width="336" height="476" rx="18" fill="none" stroke="url(#brass)" stroke-width="7"/>
+  <rect x="26" y="26" width="308" height="448" rx="12" fill="url(#rivet)" opacity=".6"/>
+  <rect x="38" y="38" width="284" height="424" rx="9" fill="#0e0c0a" stroke="#5c4328" stroke-width="2"/>
+  <ellipse cx="180" cy="234" rx="150" ry="160" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#brass)" stroke-width="3" opacity=".8">
+    <circle cx="180" cy="220" r="104"/>
+    <circle cx="180" cy="220" r="62"/>
+    <circle cx="180" cy="220" r="20"/>
+  </g>
+  <g fill="url(#brass)" opacity=".92">
+    <path d="M180 90 L195 116 L224 120 L203 142 L208 172 L180 157 L152 172 L157 142 L136 120 L165 116 Z"/>
+    <path d="M180 276 L201 268 L214 291 L201 305 L212 330 L188 319 L180 348 L172 319 L148 330 L159 305 L146 291 L159 268 Z"/>
+  </g>
+  <g fill="url(#steel)">
+    <circle cx="82" cy="96" r="16"/><circle cx="278" cy="96" r="16"/><circle cx="82" cy="346" r="16"/><circle cx="278" cy="346" r="16"/>
+  </g>
+  <g fill="#f3d69e">
+    <circle cx="82" cy="96" r="5"/><circle cx="278" cy="96" r="5"/><circle cx="82" cy="346" r="5"/><circle cx="278" cy="346" r="5"/>
+  </g>
+  <g fill="none" stroke="url(#brass)" stroke-width="2.5" opacity=".55">
+    <path d="M70 210h44v42H70zM246 210h44v42h-44z"/>
+    <path d="M80 220h24M80 228h24M80 236h24M256 220h24M256 228h24M256 236h24"/>
+  </g>
+  <g fill="#d2a15e" font-family="serif" font-size="11" letter-spacing="5" opacity=".55">
+    <text x="180" y="472" text-anchor="middle">INDUSTRIAL JUDGEMENT</text>
+  </g>
+  <rect x="35" y="35" width="290" height="430" rx="12" fill="none" stroke="#3c2b1b" stroke-width="2"/>
+</svg>

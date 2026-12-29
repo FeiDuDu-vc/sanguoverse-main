@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "job_id": "terrain-meadow-comfy",
+  "title": "宏图远征 · 无缝草地底纹（ComfyUI）",
+  "prompt_id": "5113cab5-b872-45f0-a22e-2f6f68e16808",
+  "elapsed_seconds": 206.7,
+  "finished_at_unix": 1797916221.8659816,
+  "images": [
+    {
+      "filename": "terrain-meadow-comfy-raw_00001_.png",
+      "subfolder": "pixel-art-tests\\terrain-meadow-comfy",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "7",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-meadow-comfy\\terrain-meadow-comfy-raw_00001_.png"
+    },
+    {
+      "filename": "terrain-meadow-comfy-crisp_00001_.png",
+      "subfolder": "pixel-art-tests\\terrain-meadow-comfy",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "10",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-meadow-comfy\\terrain-meadow-comfy-crisp_00001_.png"
+    }
+  ],
+  "output_paths": [
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-meadow-comfy\\terrain-meadow-comfy-raw_00001_.png",
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-meadow-comfy\\terrain-meadow-comfy-crisp_00001_.png"
+  ],
+  "api_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\terrain-meadow-comfy.api.json",
+  "ui_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\terrain-meadow-comfy.ui.json",
+  "job": {
+    "id": "terrain-meadow-comfy",
+    "title": "宏图远征 · 无缝草地底纹（ComfyUI）",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, seamless tileable pixel art grass meadow ground texture, top-down overworld terrain, lush natural green and earthy brown, tiny clover, small soft flowers, organic mottled patches, dappled light, no border, no seams, no objects, no text, 16-bit SNES JRPG background art, highly detailed pixel art",
+    "negative": "seam, border, grid, tile lines, dark lines, frame, vignette, repetition, text, watermark, signature, photo, smooth, 3d render, character, building, road, cliff, blue background",
+    "width": 512,
+    "height": 512,
+    "seed": 170303,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+}

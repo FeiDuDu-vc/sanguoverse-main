@@ -1,0 +1,302 @@
+[
+  {
+    "id": "langji",
+    "userName": "浪击",
+    "source": "96/965b893f92a47089f40c93379ebd075c9ca18e29726a2b8b8a4628525d8117dc",
+    "sourceSize": [
+      970,
+      480
+    ],
+    "desc": "巨浪拍向礁石岸边",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 163004
+  },
+  {
+    "id": "xizhang",
+    "userName": "鳞障（游戏内“汐障”）",
+    "source": "a1/a132ff4431267f427a2990a104aa14e3c8e5fb6d6773e67654ad04d3229904b5",
+    "sourceSize": [
+      956,
+      512
+    ],
+    "desc": "青蓝色鱼鳞甲壳状巨盾，带尖刺",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 121308
+  },
+  {
+    "id": "yongxi",
+    "userName": "涌息",
+    "source": "2d/2d21afdd66881d4bd20d4d6856c01f59c1fd69ed6ce34403a7fc415010e1eb99",
+    "sourceSize": [
+      938,
+      512
+    ],
+    "desc": "海底光柱下两个剪影仰望涌动光流",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 94978
+  },
+  {
+    "id": "anliu",
+    "userName": "暗流",
+    "source": "92/92831c71903fc6a991267a32a0ba3aad0b5dbabe16f91c53c0ba8cb43c524dbc",
+    "sourceSize": [
+      956,
+      524
+    ],
+    "desc": "幽深水层间一张发光卡牌漂浮",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 75460
+  },
+  {
+    "id": "chaoxun",
+    "userName": "潮汛",
+    "source": "06/06b7bf734bf32bb4f69ba7de195dcf7d844a0cf6db2f34bfd651aa72e9b2e0d9",
+    "sourceSize": [
+      966,
+      512
+    ],
+    "desc": "海底阳光光柱与地面发光潮纹",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 99295
+  },
+  {
+    "id": "luoxi",
+    "userName": "落汐",
+    "source": "e1/e1ce0085d164b93cff4ea578a29a62e13d33245cb55b9dced240e937a7aa0fe7",
+    "sourceSize": [
+      988,
+      538
+    ],
+    "desc": "潮水落在夜色海岸，留出发光潮纹",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 100046
+  },
+  {
+    "id": "shenyuanhuixiang",
+    "userName": "深渊回响",
+    "source": "4a/4ac156717a1559ab64a603a9e4d455d39777a2ae648f3c153698c32d26adf9ab",
+    "sourceSize": [
+      958,
+      522
+    ],
+    "desc": "漩涡中张开巨口的深海怪兽",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 143841
+  },
+  {
+    "id": "qianchao",
+    "userName": "潜潮",
+    "source": "55/5556b824022081566b0bf168a77f6bfbef307b54823cd51ff9d6f64c8af5cf8c",
+    "sourceSize": [
+      944,
+      518
+    ],
+    "desc": "海底光线下鲨群潜游与沉锚锁链",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 120200
+  },
+  {
+    "id": "tuichaoqingsha",
+    "userName": "退潮清沙",
+    "source": "be/be5c5c7e62efe5540bb8192d55776e71289d25e313e076af196f94a0c2d16c99",
+    "sourceSize": [
+      970,
+      510
+    ],
+    "desc": "潮水退去后发光的海岸与漂浮光球",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 119406
+  },
+  {
+    "id": "sanchaji",
+    "userName": "三叉戟破浪（游戏内“三叉戟·破浪”）",
+    "source": "12/121443a9ef5d66e708aaa28c038a6ba589e9d0c848e44045d4ef7658f0818912",
+    "sourceSize": [
+      710,
+      524
+    ],
+    "desc": "三叉戟劈开翻涌的蓝色海浪",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 121770
+  },
+  {
+    "id": "beilinkai",
+    "userName": "贝鳞铠",
+    "source": "ff/ffefb986be3ee9fa2134c1e169239afbb7464664bfaf90022935f9daa07f3bfb",
+    "sourceSize": [
+      872,
+      516
+    ],
+    "desc": "海底直立的一具鳞甲铠甲",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 117187
+  },
+  {
+    "id": "fanyingzhou",
+    "userName": "帆影舟",
+    "source": "54/544df9cfba740d55da7bdb10fb46cff359451e2e9ddb85096c0fc64cf6b61ebb",
+    "sourceSize": [
+      962,
+      514
+    ],
+    "desc": "月光中破浪的白帆木舟",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 114958
+  },
+  {
+    "id": "yuexiluo",
+    "userName": "月汐螺",
+    "source": "62/626ad98c42c620166e7e2624bf8791e2a8784d2550b7e4945299a57091bb4d97",
+    "sourceSize": [
+      802,
+      520
+    ],
+    "desc": "海床上的月纹巨螺与环流",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 143917
+  },
+  {
+    "id": "dachaohangjiang",
+    "userName": "大潮横江",
+    "source": "9e/9eb87f96dbac10096d3c91b13e42893a8cd403bdf9f90c201d30c83b2364f689",
+    "sourceSize": [
+      970,
+      512
+    ],
+    "desc": "三位观潮者面对排天巨浪与飞散卡牌",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 150955
+  },
+  {
+    "id": "haiwulongzhao",
+    "userName": "海雾笼罩",
+    "source": "a0/a07e050ae6d7486a171de22c52db8414dea0a607a9c964ef6b7b556b903a4740",
+    "sourceSize": [
+      972,
+      516
+    ],
+    "desc": "大雾弥漫的海岸边披斗篷的人影",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 86758
+  },
+  {
+    "id": "yuanwo",
+    "userName": "渊涡",
+    "source": "8d/8ddcaaf43e55d66db9d56f16f843dc2b92f88ae9d98dfbfcd6820c509db44d28",
+    "sourceSize": [
+      966,
+      522
+    ],
+    "desc": "海底巨涡卷起破碎卡牌碎片",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 122277
+  },
+  {
+    "id": "chaoxigongming",
+    "userName": "潮汐共鸣",
+    "source": "be/becc8831fdde69fc6d09f766addc87a3eaf66666918aaf09cf638d8962700df0",
+    "sourceSize": [
+      1074,
+      642
+    ],
+    "desc": "海底发光法阵、光束与手持卡牌的众人剪影",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 147796
+  },
+  {
+    "id": "jiaoshibaolei",
+    "userName": "礁石壁垒",
+    "source": "74/746ac3ec3a4adac03260a5efe7e3c1f50c04fc4674e6d92ffb1e71205d16a98f",
+    "sourceSize": [
+      972,
+      514
+    ],
+    "desc": "巨大贝壳礁石立壁挡在潮水前",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 136876
+  },
+  {
+    "id": "xihe",
+    "userName": "汐核",
+    "source": "43/43ecf5325fc98f90fe40dda4f9cb564138b4c932bd7f64e0d0aeadbe39c35359",
+    "sourceSize": [
+      968,
+      508
+    ],
+    "desc": "深蓝水灵手捧发光汐核潮球站在祭坛前",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 134562
+  },
+  {
+    "id": "yuezhichaijing",
+    "userName": "月之潮晶",
+    "source": "0e/0e859f245709e5012675540df5256fbd4190497a82db3407ace4086d125a8e0f",
+    "sourceSize": [
+      992,
+      524
+    ],
+    "desc": "海底遗迹中央的发光潮晶与同心涟漪",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 135950
+  }
+]

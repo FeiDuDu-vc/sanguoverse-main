@@ -1,0 +1,16 @@
+- insert:
+    - id: mcp-server-godot
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: godot
+        transport: stdio
+        command: 'C:\Users\33881\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe'
+        args:
+          - 'C:\Users\33881\.dsh\mcp-servers\godot-mcp\node_modules\@coding-solo\godot-mcp\build\index.js'
+        env:
+          GODOT_PATH: 'D:\Godot_v4.7.2-stable_mono_win64\Godot_v4.7.2-stable_mono_win64_console.exe'
+          DEBUG: 'false'
+        cwd: 'C:\Users\33881\.dsh\mcp-servers\godot-mcp'
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000
+        toolLoading: on-demand

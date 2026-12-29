@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "job_id": "01-red-cliffs",
+  "title": "赤壁星火",
+  "prompt_id": "d45a61b2-5691-4c9a-b612-add8c6f61116",
+  "elapsed_seconds": 222.92,
+  "finished_at_unix": 1797915106.70277,
+  "images": [
+    {
+      "filename": "01-red-cliffs-raw_00001_.png",
+      "subfolder": "pixel-art-tests\\01-red-cliffs",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "7",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\01-red-cliffs\\01-red-cliffs-raw_00001_.png"
+    },
+    {
+      "filename": "01-red-cliffs-crisp_00001_.png",
+      "subfolder": "pixel-art-tests\\01-red-cliffs",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "10",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\01-red-cliffs\\01-red-cliffs-crisp_00001_.png"
+    }
+  ],
+  "output_paths": [
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\01-red-cliffs\\01-red-cliffs-raw_00001_.png",
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\01-red-cliffs\\01-red-cliffs-crisp_00001_.png"
+  ],
+  "api_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\01-red-cliffs.api.json",
+  "ui_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\01-red-cliffs.ui.json",
+  "job": {
+    "id": "01-red-cliffs",
+    "title": "赤壁星火",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, epic night battle at the Red Cliffs on the Yangtze River, ancient Chinese wooden warships with crimson sails, a great chain bridge across the water, orange fire and towering smoke, a heroic strategist in white robes standing on the bow of the lead ship, full moon, teal and gold palette, 16-bit SNES JRPG background art, highly detailed pixel art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+    "width": 512,
+    "height": 512,
+    "seed": 170101,
+    "steps": 25,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+}

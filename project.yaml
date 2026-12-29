@@ -1,0 +1,29 @@
+# CCGS project configuration — Sanguoverse 宏图远征 / existing web game.
+# Framework source: Donchitos/Claude-Code-Game-Studios v1.3.0 (MIT), see docs/CCGS-INTEGRATION.md.
+schema_version: 1
+
+framework:
+  version: 1.3.0
+  last_upgraded: 2026-12-22
+
+engine:
+  name: "Unity"
+  version: "6000.3.31f1"
+  language: "C#"
+  rendering: "URP"
+  physics: "PhysX"
+  code_root: "unity/HongtuExpedition/Assets"
+  test_root: "unity/HongtuExpedition/Assets/Tests"
+
+specialists:
+  code: "unity-specialist"
+  shader: "unity-shader-specialist"
+  ui: "unity-ui-specialist"
+  additional: ["unity-dots-specialist", "unity-addressables-specialist"]
+
+naming:
+  classes: PascalCase
+  variables: camelCase
+  constants: SCREAMING_SNAKE
+  files: PascalCase
+  scenes: PascalCase

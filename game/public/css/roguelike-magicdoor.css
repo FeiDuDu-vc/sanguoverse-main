@@ -1,0 +1,292 @@
+/* 时隙尖塔 · 魔法门风格改造版
+   Reference read: D:\跨时空三国杀\魔法门 (four painted world / town / battle boards)
+   and 五阵营兵种表.xlsx (faction anchors & palettes). No screenshot or third-party
+   pixel art is copied into the game: this is a CSS-only, slightly altered take on
+   aged wood, oxblood panels, brass bevels and a parchment campaign map. */
+
+.rl-root {
+  --md-accent: #d7ad69;
+  --md-accent-rgb: 215, 173, 105;
+  --md-wine: #451b16;
+  --md-wine-deep: #1e0f0b;
+  --md-wood: #2d1a11;
+  --md-wood-deep: #130b08;
+  --md-brass: #b88b4c;
+  --md-brass-hi: #f1d08c;
+  --md-ink: #ecd7ad;
+  --md-paper: #d7bf8d;
+  color: #ecdab7;
+  background-color: #0f0a08;
+  background-image:
+    radial-gradient(88% 58% at 50% -7%, rgba(var(--md-accent-rgb), .17), transparent 58%),
+    radial-gradient(95% 70% at 50% 112%, rgba(0, 0, 0, .55), transparent 73%),
+    repeating-linear-gradient(96deg, rgba(255, 216, 154, .03) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(2deg, rgba(0, 0, 0, .14) 0 1px, transparent 1px 17px),
+    linear-gradient(180deg, #1e130d 0%, #130d0a 45%, #090706 100%);
+  background-attachment: fixed;
+}
+.rl-civ-cn { --md-accent: #e0b571; --md-accent-rgb: 224, 181, 113; --md-wine: #55251e; --md-wood: #162422; }
+.rl-civ-eg { --md-accent: #cdb0e6; --md-accent-rgb: 205, 176, 230; --md-wine: #45245a; --md-wood: #2a1a22; }
+.rl-civ-ind { --md-accent: #e0aa67; --md-accent-rgb: 224, 170, 103; --md-wine: #552915; --md-wood: #2c1e16; }
+.rl-civ-tide { --md-accent: #79d2d4; --md-accent-rgb: 121, 210, 212; --md-wine: #23414a; --md-wood: #13252c; }
+.rl-civ-chrono { --md-accent: #bab7e8; --md-accent-rgb: 186, 183, 232; --md-wine: #3c3255; --md-wood: #201d2f; }
+
+/* A thin campaign border, not a copied screenshot frame. */
+.rl-root::before {
+  content: "";
+  position: fixed;
+  inset: 5px;
+  z-index: 65;
+  border: 1px solid rgba(var(--md-accent-rgb), .22);
+  box-shadow: inset 0 0 0 1px rgba(12, 7, 5, .58);
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ carved top bar */
+.rl-header {
+  background: linear-gradient(180deg, #341e13 0%, #24140d 46%, #160d09 100%);
+  border-bottom: 2px solid #b78d50;
+  box-shadow: 0 2px 0 #080504, 0 4px 0 #8a6a3e, 0 0 0 1px rgba(255, 224, 162, .13), 0 12px 25px rgba(0, 0, 0, .46);
+}
+.rl-header::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 4px;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, #c7a15f 13%, #f5d999 50%, #c7a15f 87%, transparent);
+  opacity: .38;
+}
+.rl-brand-sigil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #bd9352;
+  border-radius: 3px;
+  background: radial-gradient(circle at 36% 27%, #6f4d2c 0%, #372015 54%, #150c08 100%);
+  box-shadow: 0 0 0 1px #0c0705, inset 0 0 0 2px rgba(248, 216, 150, .15), inset 0 -8px 14px rgba(0, 0, 0, .45);
+  color: #ffe4a4;
+  font-size: 27px;
+  line-height: 1;
+  text-shadow: 1px 2px 0 #2e190d, 0 0 13px rgba(245, 189, 99, .35);
+}
+.rl-brand-title { color: #ffe2a6; letter-spacing: .17em; text-shadow: 2px 2px 0 #29160c, 0 0 16px rgba(var(--md-accent-rgb), .16); }
+.rl-brand-sub { color: #bca27a; letter-spacing: .22em; }
+.rl-home,
+.rl-runbar button,
+.rl-continue-btn {
+  border: 1px solid #997749 !important;
+  background: linear-gradient(180deg, #52291f 0%, #2d1711 57%, #1b0e0a 100%) !important;
+  color: #f2d59d !important;
+  box-shadow: 0 0 0 1px #0a0605, inset 0 1px 0 rgba(255, 229, 176, .18), 0 2px 0 #0a0605 !important;
+  text-shadow: 0 1px 0 #1a0d09;
+}
+.rl-home:hover,
+.rl-runbar button:hover,
+.rl-continue-btn:hover {
+  border-color: var(--md-brass-hi) !important;
+  background: linear-gradient(180deg, #712f22 0%, #3f1c14 57%, #1e0f0a 100%) !important;
+  color: #fff0c2 !important;
+}
+.rl-runbar > span {
+  padding: 2px 6px;
+  border: 1px solid rgba(var(--md-accent-rgb), .24);
+  background: rgba(13, 8, 6, .42);
+  color: #ead6b0;
+}
+.rl-runbar-floor { color: #f1c87c !important; }
+.rl-runbar-hp { color: #f0a08a !important; }
+.rl-runbar-gold { color: #f3ce7b !important; }
+
+/* ------------------------------------------------------------------ relic rail like an old inventory strip */
+.rl-relic-shelf {
+  background: linear-gradient(90deg, #23140d 0%, #342016 33%, #25150e 67%, #160d09 100%);
+  border-bottom: 2px solid #a17c48;
+  box-shadow: 0 2px 0 #070504, inset 0 1px 0 rgba(255, 228, 174, .06), 0 8px 16px rgba(0, 0, 0, .35);
+}
+.rl-relic-shelf-label { color: #e3c690; letter-spacing: .08em; }
+.rl-relic-tile {
+  border: 1px solid #9b7948;
+  background: linear-gradient(180deg, #43251b 0%, #26140e 65%, #180d09 100%);
+  color: #f0d6a4;
+  box-shadow: 0 0 0 1px #0b0605, inset 0 1px 0 rgba(255, 230, 180, .08), 2px 2px 0 #0b0605 !important;
+}
+.rl-relic-tile:hover { border-color: #e0b56b; filter: brightness(1.12); }
+
+/* ------------------------------------------------------------------ hero selection: brass-trimmed roster cards */
+.rl-select-head h1 { color: #ffe2a6; text-shadow: 3px 3px 0 #29160c, 0 0 25px rgba(var(--md-accent-rgb), .16); }
+.rl-select-head p { color: #c8b596; }
+.rl-select-head .rl-eyebrow, .rl-select-foot .rl-eyebrow { color: var(--md-accent); }
+.rl-select-facts span { border-color: #81623a; background: linear-gradient(180deg, rgba(88, 50, 28, .35), rgba(20, 12, 9, .5)); color: #d3bf9f; }
+.rl-select-facts b { color: #f0ca89; }
+.rl-hero-pick {
+  background:
+    radial-gradient(135% 70% at 50% 0%, rgba(var(--md-accent-rgb), .10), transparent 55%),
+    linear-gradient(155deg, #2b1c14 0%, #1e130e 56%, #110b08 100%);
+  border-color: #87643b;
+  box-shadow: 0 0 0 2px #0a0604, inset 0 0 0 1px rgba(255, 225, 170, .07), 3px 3px 0 rgba(0, 0, 0, .55) !important;
+}
+.rl-hero-pick:hover {
+  border-color: var(--rl-civ, var(--md-brass-hi));
+  background:
+    radial-gradient(135% 70% at 50% 0%, rgba(255, 195, 108, .15), transparent 55%),
+    linear-gradient(155deg, #3b2418 0%, #23140e 58%, #120b08 100%);
+  box-shadow: 0 0 0 2px #0a0604, 3px 3px 0 #070504, 0 0 22px rgba(var(--md-accent-rgb), .18) !important;
+}
+.rl-hero-pick.is-selected {
+  border-color: var(--rl-civ, #ffd88d);
+  background:
+    radial-gradient(135% 70% at 50% 0%, rgba(255, 202, 113, .22), transparent 58%),
+    linear-gradient(155deg, #43261a 0%, #28160f 58%, #130b08 100%);
+  box-shadow: 0 0 0 2px #0a0604, 0 0 0 3px rgba(240, 199, 122, .33), 0 0 26px rgba(var(--md-accent-rgb), .26), inset 0 0 34px rgba(var(--md-accent-rgb), .10) !important;
+}
+.rl-hero-pick .rl-hp-art { border-color: #75522f; background: radial-gradient(ellipse at 50% 35%, #4d2b1b, #1d110b 72%); }
+.rl-hp-emblem { color: var(--rl-civ, #e4b66d); text-shadow: 0 0 9px rgba(var(--md-accent-rgb), .25); }
+.rl-hp-name { color: #ffe2a6; }
+.rl-select-foot {
+  border: 2px solid #9e7a45;
+  background: linear-gradient(180deg, #382118 0%, #23140e 54%, #150c09 100%);
+  box-shadow: 0 0 0 2px #090604, inset 0 0 0 1px rgba(255, 222, 164, .08), 0 13px 34px rgba(0, 0, 0, .55), 0 0 26px rgba(var(--md-accent-rgb), .12);
+}
+.rl-picked-copy h2 { color: #ffe1a3; }
+
+/* ------------------------------------------------------------------ parchment campaign map, bronze side-board */
+.rl-map-panel {
+  border: 2px solid #b89153;
+  background:
+    radial-gradient(ellipse at 50% 9%, #ead6a6 0%, #d7bb84 46%, #b99664 100%);
+  box-shadow: 0 0 0 2px #090604, 0 0 0 3px #684925, 0 18px 35px rgba(0, 0, 0, .55), inset 0 0 0 2px rgba(255, 236, 184, .25), inset 0 0 52px rgba(83, 43, 17, .33);
+}
+.rl-map-panel::before, .rl-map-panel::after { border-color: #6a431f; width: 13px; height: 13px; }
+.rl-map-title h1 { color: #2e190b; text-shadow: 0 1px 0 rgba(255, 240, 196, .4); }
+.rl-map-hint { color: #56351d; }
+.rl-map-side {
+  border: 2px solid #9e7c49;
+  background: linear-gradient(180deg, #2c1b13 0%, #1b110d 48%, #120b08 100%);
+  box-shadow: 0 0 0 2px #090604, inset 0 0 0 1px rgba(255, 224, 164, .06), 0 12px 28px rgba(0, 0, 0, .45);
+}
+.rl-map-hero { border-bottom-color: #6e532f; }
+.rl-map-hero b { color: #ffe1a6; }
+.rl-map-legend .rl-legend-grid span { color: #d6c09a; }
+.rl-node-rest {
+  background: linear-gradient(160deg, #f2d795 0%, #d8aa63 100%);
+  border-color: #ab5c25;
+  box-shadow: 0 0 0 2px rgba(67, 35, 14, .7), 0 0 14px rgba(255, 145, 49, .24), 3px 3px 0 rgba(44, 27, 12, .55) !important;
+}
+.rl-node-rest .rl-node-icon { color: #a43b13; text-shadow: 0 1px 0 rgba(255, 241, 191, .65), 0 0 10px rgba(255, 128, 37, .55); }
+.rl-node-rest.is-available { background: linear-gradient(160deg, #ffe8a4, #e8af59); border-color: #ffb64a; box-shadow: 0 0 0 2px #753a15, 0 0 29px rgba(255, 141, 42, .72) !important; }
+.rl-node-boss { border-color: #682a1c; background: linear-gradient(160deg, #f0c891, #d19766); }
+.rl-edge { stroke: rgba(91, 54, 24, .5); }
+
+/* ------------------------------------------------------------------ battle console: oxblood + brass, like a painted town HUD */
+.rl-arena {
+  box-shadow: inset 0 0 0 1px rgba(var(--md-accent-rgb), .13), inset 0 0 70px rgba(8, 5, 4, .25);
+}
+.rl-player-battle { text-shadow: 0 1px 0 #1b0d08; }
+.rl-b-name { color: #ffe1a3; text-shadow: 2px 2px 0 #2d160c, 0 0 18px rgba(var(--md-accent-rgb), .16); }
+.rl-player-figure, .rl-enemy-sprite { filter: drop-shadow(0 0 9px rgba(0, 0, 0, .4)); }
+.rl-skillbtn {
+  border: 1px solid #a67d44;
+  background: linear-gradient(180deg, rgba(68, 34, 22, .96) 0%, rgba(31, 17, 12, .97) 58%, rgba(16, 10, 8, .98) 100%);
+  color: #f2d7a2;
+  box-shadow: 0 0 0 2px #090604, inset 0 1px 0 rgba(255, 228, 173, .11), 0 2px 0 rgba(0, 0, 0, .5) !important;
+}
+.rl-skillbtn:hover { border-color: var(--md-brass-hi); background: linear-gradient(180deg, rgba(90, 42, 26, .98), rgba(34, 18, 12, .98)); }
+.rl-skillbtn.is-ready { box-shadow: 0 0 0 2px #090604, inset 0 0 0 1px rgba(255, 222, 159, .13), 0 0 18px rgba(var(--md-accent-rgb), .28) !important; }
+.rl-status.shield { background: rgba(52, 31, 18, .7); border-color: #b39059; }
+.rl-hand-dock {
+  border-top: 2px solid #b48b4f;
+  background: linear-gradient(180deg, rgba(45, 26, 17, .95) 0%, rgba(22, 13, 10, .98) 45%, rgba(9, 6, 5, .99) 100%);
+  box-shadow: 0 -2px 0 #090604, 0 -12px 32px rgba(0, 0, 0, .32), inset 0 1px 0 rgba(255, 226, 170, .08);
+}
+.rl-hand-tools .rl-pile-pair button {
+  border-color: #957347;
+  background: linear-gradient(180deg, rgba(72, 39, 26, .72), rgba(20, 12, 9, .86));
+  color: #e4c58e;
+}
+.rl-endturn {
+  border: 2px solid #c09a61;
+  background:
+    linear-gradient(180deg, rgba(255, 222, 164, .12) 0 9%, transparent 9% 90%, rgba(0, 0, 0, .2) 90%),
+    linear-gradient(180deg, #722b21 0%, #471913 55%, #2b100d 100%);
+  color: #ffe3ae;
+  letter-spacing: .05em;
+  text-shadow: 0 1px 0 #2c100b;
+  box-shadow: 0 0 0 2px #0a0605, inset 0 1px 0 rgba(255, 229, 177, .2), 0 3px 0 #090504 !important;
+}
+.rl-endturn:hover:not(:disabled) { border-color: #ffe0a1; background: linear-gradient(180deg, #8b3828 0%, #5e2018 55%, #36130e 100%); }
+.rl-endturn small { color: #dcb982; letter-spacing: .14em; }
+.rl-hand-caption { color: #c5ae87; }
+.rl-notes { color: #c6ad86; }
+.rl-tchip { color: #e3c68f; border-color: #87673d; background: rgba(48, 26, 17, .74); }
+
+/* ------------------------------------------------------------------ campfires before the boss: warm sanctuary over dark wood */
+.rl-rest-card {
+  position: relative;
+  border: 2px solid #c09653;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 161, 62, .30), transparent 56%),
+    radial-gradient(ellipse at 50% 108%, rgba(107, 38, 19, .32), transparent 58%),
+    linear-gradient(155deg, #3b1e15 0%, #24130e 52%, #120b08 100%);
+  box-shadow: 0 0 0 2px #090604, 0 0 0 3px #684723, 0 24px 50px rgba(0, 0, 0, .55), inset 0 0 0 2px rgba(255, 225, 165, .11), inset 0 0 44px rgba(255, 132, 42, .07);
+}
+.rl-rest-card::before, .rl-rest-card::after {
+  content: "✦";
+  position: absolute;
+  top: 10px;
+  color: #e2b366;
+  font-size: 15px;
+  text-shadow: 0 0 10px rgba(255, 170, 70, .4);
+  opacity: .8;
+}
+.rl-rest-card::before { left: 15px; }
+.rl-rest-card::after { right: 15px; }
+.rl-rest-fire { font-size: 76px; text-shadow: 0 0 32px rgba(255, 144, 42, .72), 0 0 58px rgba(255, 90, 27, .26); filter: saturate(1.15); }
+.rl-rest-card .rl-eyebrow { color: #e4b76e; letter-spacing: .21em; }
+.rl-rest-card h1 { color: #ffe2a4; text-shadow: 3px 3px 0 #2b160d, 0 0 28px rgba(255, 163, 65, .2); }
+.rl-rest-card p { color: #d7bd97; }
+.rl-rest-option {
+  border: 1px solid #987043;
+  background: linear-gradient(180deg, rgba(71, 37, 24, .7), rgba(24, 14, 10, .85));
+  box-shadow: inset 0 1px 0 rgba(255, 225, 165, .08), 0 2px 0 #090604;
+  color: #f0d3a0;
+}
+.rl-rest-option:hover {
+  border-color: #f1ca82;
+  background: linear-gradient(180deg, rgba(121, 57, 28, .72), rgba(37, 20, 12, .9));
+  transform: translateY(-2px);
+}
+.rl-rest-option[data-rl="rest-heal"] { border-color: #c79a56; background: linear-gradient(180deg, rgba(117, 57, 27, .66), rgba(40, 21, 13, .86)); }
+.rl-rest-option b { color: #ffe0a0; }
+.rl-rest-option span { color: #cdb58f; }
+
+/* ------------------------------------------------------------------ shared brass buttons and detail sheet */
+.rl-next-btn, .rl-skip-btn {
+  border: 1px solid #bea06c;
+  background: linear-gradient(180deg, #4e2a1c 0%, #31190f 52%, #1a0e0a 100%);
+  color: #f2d49a;
+  box-shadow: 0 0 0 2px #090604, inset 0 1px 0 rgba(255, 234, 187, .15), 0 2px 0 #090604;
+}
+.rl-next-btn:hover, .rl-skip-btn:hover { border-color: #f3cf8a; background: linear-gradient(180deg, #6f321e 0%, #411c12 55%, #1e0f0a 100%); color: #fff0c3; }
+.rl-unit-info {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(var(--md-accent-rgb), .10), transparent 44%),
+    linear-gradient(155deg, #2e1c14 0%, #1a100c 54%, #0c0807 100%);
+  border-color: #b79057;
+  box-shadow: 0 0 0 2px #090605, 0 0 0 3px #5e3f20, 0 24px 60px rgba(0, 0, 0, .6), inset 0 0 0 1px rgba(255, 230, 180, .07);
+}
+.rl-unit-cover { background: radial-gradient(ellipse at 50% 42%, rgba(42, 25, 15, .62), rgba(4, 3, 3, .9) 76%), repeating-linear-gradient(0deg, rgba(233, 192, 122, .035) 0 1px, transparent 1px 4px); }
+
+@media (max-width: 700px) {
+  .rl-root::before { inset: 3px; }
+  .rl-brand-sigil { width: 35px; height: 35px; font-size: 23px; border-width: 1px; }
+  .rl-header::after { left: 10px; right: 10px; }
+  .rl-rest-fire { font-size: 62px; }
+  .rl-rest-card::before, .rl-rest-card::after { top: 7px; font-size: 12px; }
+  .rl-rest-card::before { left: 9px; }
+  .rl-rest-card::after { right: 9px; }
+}

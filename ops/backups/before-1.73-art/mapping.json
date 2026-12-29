@@ -1,0 +1,306 @@
+[
+  {
+    "id": "taijibu",
+    "name": "太极步",
+    "source": "bb/bb08d2a8c985582451729cbba5d59df781008c7f13123a542c42639e4e74ab5f",
+    "sourceSize": [
+      960,
+      524
+    ],
+    "desc": "白衣武者在小院中摆太极架势，蓝白气旋环绕",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 92382
+  },
+  {
+    "id": "shennongdan",
+    "name": "神农丹",
+    "source": "60/60aaccaaa7f96a7b5e37cc0380e7f92623bf80ff38858c66fb5eb7d98c5be29e",
+    "sourceSize": [
+      906,
+      508
+    ],
+    "desc": "丹炉旁翠绿发光丹丸，金色药枝与叶片",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 87238
+  },
+  {
+    "id": "weiweijiuzhao",
+    "name": "围魏救赵",
+    "source": "3b/3b4bef32399cf76415b576e22b3f2e50d7c6d42a7dd0a3dcb73d7a69e4b62f93",
+    "sourceSize": [
+      974,
+      516
+    ],
+    "desc": "铁骑与攻城军阵逼近城门，夜空划过银白流光",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 103979
+  },
+  {
+    "id": "taijinizhuan",
+    "name": "太极逆转",
+    "source": "2d/2d07343b5262e2fabbd72115874b2fd2fd470c80851dc6da52ddfa1162aedb4b",
+    "sourceSize": [
+      922,
+      492
+    ],
+    "desc": "巨大太极阴阳镜前，一柄剑被金蓝气流环绕挡回",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 102584
+  },
+  {
+    "id": "jiedongfeng",
+    "name": "借东风",
+    "source": "5a/5a149178aabccd0e7677eae24a97c61b06e033b15989d73f107e2105b662cc54",
+    "sourceSize": [
+      926,
+      524
+    ],
+    "desc": "狂风中猎猎飘扬的红旗与远处军阵",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 102233
+  },
+  {
+    "id": "bazhentu",
+    "name": "八阵图",
+    "source": "6f/6fdd5236adb2820d9cc1b6980b543607f50cb38d865213c4019921292873dbc8",
+    "sourceSize": [
+      964,
+      520
+    ],
+    "desc": "男子在发光石阵圆台上方操纵悬浮卡牌",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 110807
+  },
+  {
+    "id": "shengdongjixi",
+    "name": "声东击西",
+    "source": "57/572799c4b3df31291ed103eaca211aa4386406265e77f7236b5b8084354499d6",
+    "sourceSize": [
+      976,
+      506
+    ],
+    "desc": "粮车、步兵与骑兵分队在战场上分路造势",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 85531
+  },
+  {
+    "id": "fanjianji",
+    "name": "反间计",
+    "source": "db/dbeb6a0147020fd9ad2eb2ff3bb49f477ff6ff5742e7f14042474cfd7ec32d34",
+    "sourceSize": [
+      950,
+      506
+    ],
+    "desc": "昏暗殿中戴冕冠者把火漆密信递给他人的使者",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 95058
+  },
+  {
+    "id": "qingxinling",
+    "name": "清心令",
+    "source": "53/535dba8c5f8c7ecfe5dfebfdb65c6a435753157d4c1475d142aa36984efbd05f",
+    "sourceSize": [
+      912,
+      474
+    ],
+    "desc": "桃花山亭前香烟缭绕的青铜香炉",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 116440
+  },
+  {
+    "id": "jiguangliannu",
+    "name": "机关连弩",
+    "source": "37/372c404c7e60331da67fb20a12c23026427b3e2259ed33fd648f82035e379b03",
+    "sourceSize": [
+      886,
+      450
+    ],
+    "desc": "木制机关床弩/连弩，箭矢上弦待发",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 73118
+  },
+  {
+    "id": "yinyangjing",
+    "name": "阴阳镜",
+    "source": "46/46aad755f5dfd969aec0bb2c8c0d3ecd1076faa1422570ebf6ae4b66c339025e",
+    "sourceSize": [
+      788,
+      536
+    ],
+    "desc": "八角阴阳镜映出昼与夜、日与月的两面",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 83200
+  },
+  {
+    "id": "muyuan",
+    "name": "木鸢",
+    "source": "9f/9f9657b3344c12eb90a4c8a086da934932496f525f1144210447df7bd22274f6",
+    "sourceSize": [
+      912,
+      476
+    ],
+    "desc": "展翅驮着行囊的木质机关鸢鸟",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 81884
+  },
+  {
+    "id": "sinan",
+    "name": "司南",
+    "source": "5d/5ddac97f37e45c030fdfccf561c8fd6615e17e554dd8a52ed75ba69279cfa4b2",
+    "sourceSize": [
+      738,
+      522
+    ],
+    "desc": "青铜司南勺在八卦盘上牵引灵光卡牌",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 68450
+  },
+  {
+    "id": "liaoyuandongfeng",
+    "name": "燎原东风",
+    "source": "00/002e3044a5b284ef1c8f768415ec7edc3c14729fac9bcdeba670c9d3f597762e",
+    "sourceSize": [
+      960,
+      516
+    ],
+    "desc": "火流星划破夜空，烈焰流星席卷敌军营地",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 149759
+  },
+  {
+    "id": "yinyangdaoxuan",
+    "name": "阴阳倒悬",
+    "source": "aa/aabc407c71c17ee0e96cc7e053284e84ea1eaad783a5c18ccfc5473fb838d4cb",
+    "sourceSize": [
+      936,
+      522
+    ],
+    "desc": "天穹中的太极浑天仪，左右悬日与月",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 133106
+  },
+  {
+    "id": "yinghuoshouxin",
+    "name": "荧惑守心",
+    "source": "04/04dec96c3ec83576d1ec3ced08f1903c04f5e70a0087eb99ec101fae471cbf40",
+    "sourceSize": [
+      960,
+      514
+    ],
+    "desc": "赤红日食（荧惑蚀日）悬在观星台与浑天仪之上",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 131038
+  },
+  {
+    "id": "beipingjunling",
+    "name": "北平军令",
+    "source": "a5/a53ff70eb0b5376b218e96025c30ca74c0e416e825e23031157f3b3f090105f5",
+    "sourceSize": [
+      972,
+      526
+    ],
+    "desc": "蓝色披风主帅立于城楼前，挥手号令千军",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 153071
+  },
+  {
+    "id": "muniuliuma",
+    "name": "木牛流马",
+    "source": "ff/ff9b470a5356f8feaa65ea17c35c59aab2c928b40e22269d190a7689b4fc9b4d",
+    "sourceSize": [
+      944,
+      504
+    ],
+    "desc": "机械木牛牵引满载木车在山道行进",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 137966
+  },
+  {
+    "id": "xueshi",
+    "name": "血食祭祀",
+    "source": "3e/3ec565731e961d8639ddb033fe0bbea506187479ef92dc9b1483af10c44b8b47",
+    "sourceSize": [
+      906,
+      510
+    ],
+    "desc": "祭祀大殿中央的巨大青铜鼎，四周红幡与火盆",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 121844
+  }
+]

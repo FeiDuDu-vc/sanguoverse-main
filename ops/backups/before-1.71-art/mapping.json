@@ -1,0 +1,32 @@
+[
+  {
+    "id": "jinggehuiqi",
+    "userName": "鲸鱼回响（游戏内“鲸歌回响”）",
+    "source": "3d/3db83ea54767d091463ee1733365823be58bc196a6e2905986b82f28ef9302bf",
+    "sourceSize": [
+      968,
+      510
+    ],
+    "desc": "漩涡光环前巨口海兽与发光鲸晶卡牌",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 144544
+  },
+  {
+    "id": "chaoxuying",
+    "userName": "汐潮虚影",
+    "source": "0e/0e18175f16cf6e49770012009a6cd051e9479d99238aec1875d4ebf7274834ca",
+    "sourceSize": [
+      946,
+      520
+    ],
+    "desc": "海底光束下降临的双生潮灵与仰望的小小人影",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 132286
+  }
+]

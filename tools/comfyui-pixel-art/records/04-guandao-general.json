@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "job_id": "04-guandao-general",
+  "title": "武圣·青龙",
+  "prompt_id": "f8c1cf0d-622e-4e8a-9cf1-a754d8820abf",
+  "elapsed_seconds": 170.73,
+  "finished_at_unix": 1797915452.4907095,
+  "images": [
+    {
+      "filename": "04-guandao-general-raw_00001_.png",
+      "subfolder": "pixel-art-tests\\04-guandao-general",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "7",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\04-guandao-general\\04-guandao-general-raw_00001_.png"
+    },
+    {
+      "filename": "04-guandao-general-crisp_00001_.png",
+      "subfolder": "pixel-art-tests\\04-guandao-general",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "10",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\04-guandao-general\\04-guandao-general-crisp_00001_.png"
+    }
+  ],
+  "output_paths": [
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\04-guandao-general\\04-guandao-general-raw_00001_.png",
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\04-guandao-general\\04-guandao-general-crisp_00001_.png"
+  ],
+  "api_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\04-guandao-general.api.json",
+  "ui_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\04-guandao-general.ui.json",
+  "job": {
+    "id": "04-guandao-general",
+    "title": "武圣·青龙",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "pixelsprite, full body pixel art sprite of a legendary Chinese general, long black beard, green dragon armor with gold trim, holding a guandao polearm, heroic stance, facing forward, white background, 16-bit SNES RPG boss sprite, clean silhouette, vibrant colors",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy, cropped, out of frame",
+    "width": 512,
+    "height": 512,
+    "seed": 170404,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+}

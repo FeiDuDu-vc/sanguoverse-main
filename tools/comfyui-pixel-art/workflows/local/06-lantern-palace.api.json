@@ -1,0 +1,171 @@
+{
+  "1": {
+    "inputs": {
+      "ckpt_name": "DreamShaper_8_pruned.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load pixel-art checkpoint"
+    }
+  },
+  "2": {
+    "inputs": {
+      "lora_name": "pixelartredmond-15v.safetensors",
+      "strength_model": 0.8,
+      "strength_clip": 0.8,
+      "model": [
+        "1",
+        0
+      ],
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "LoraLoader",
+    "_meta": {
+      "title": "LoRA: pixelartredmond-15v.safetensors"
+    }
+  },
+  "3": {
+    "inputs": {
+      "text": "Pixel Art, PixArFK, detailed ancient Chinese palace banquet in a lantern-lit garden, ornate roof and red pillars, gold and jade, willow trees, lantern reflections in a pond, warm atmospheric night scene, game illustration",
+      "clip": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive prompt"
+    }
+  },
+  "4": {
+    "inputs": {
+      "text": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed, bad anatomy",
+      "clip": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative prompt"
+    }
+  },
+  "5": {
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Canvas size"
+    }
+  },
+  "6": {
+    "inputs": {
+      "seed": 170606,
+      "steps": 20,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "model": [
+        "2",
+        0
+      ],
+      "positive": [
+        "3",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "Pixel-art sampler"
+    }
+  },
+  "7": {
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Decode pixels"
+    }
+  },
+  "8": {
+    "inputs": {
+      "filename_prefix": "pixel-art-tests/06-lantern-palace/06-lantern-palace-raw",
+      "images": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save raw 512px output"
+    }
+  },
+  "9": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "width": 128,
+      "height": 128,
+      "crop": "disabled",
+      "image": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "ImageScale",
+    "_meta": {
+      "title": "Pixel pass: downsample to 128×128"
+    }
+  },
+  "10": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "width": 512,
+      "height": 512,
+      "crop": "disabled",
+      "image": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "ImageScale",
+    "_meta": {
+      "title": "Pixel pass: nearest-neighbour ×4"
+    }
+  },
+  "11": {
+    "inputs": {
+      "filename_prefix": "pixel-art-tests/06-lantern-palace/06-lantern-palace-crisp",
+      "images": [
+        "10",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save crisp pixel-grid output"
+    }
+  }
+}

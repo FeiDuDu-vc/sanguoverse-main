@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GamRef game UI reference MCP",
+    "description": "Registers the hosted GamRef MCP at gamref.com/api/mcp with OAuth and on-demand tools. A GamRef Pro plan and browser OAuth approval are required before tools connect.",
+    "detail": "docs/DETAIL.md"
+  }
+}

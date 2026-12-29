@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "id": "fb_664ab28f",
+      "at": 1797577099247,
+      "userId": "u_e79fdd13000b",
+      "username": "tttttt",
+      "guest": false,
+      "type": "bug",
+      "contact": "",
+      "message": "选卡页面有bug，每次改动都会自动调到顶上",
+      "version": "1.18.0"
+    }
+  ]
+}

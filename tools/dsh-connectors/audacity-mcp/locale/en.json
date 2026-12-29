@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Audacity audio MCP",
+    "description": "Connects local Audacity 3.7.9 via mod-script-pipe. Tools load on demand as mcp__audacity__*.",
+    "detail": "docs/DETAIL.md"
+  }
+}

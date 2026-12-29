@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Krita canvas MCP · KritaPilot",
+    "description": "Connects local Krita 5.3.5 through the KritaPilot 1.0.20 canvas plugin. Tools load on demand as mcp__krita__*.",
+    "detail": "docs/DETAIL.md"
+  }
+}

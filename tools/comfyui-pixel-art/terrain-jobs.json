@@ -1,0 +1,34 @@
+[
+  {
+    "id": "terrain-meadow-comfy",
+    "title": "宏图远征 · 无缝草地底纹（ComfyUI）",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, seamless tileable pixel art grass meadow ground texture, top-down overworld terrain, lush natural green and earthy brown, tiny clover, small soft flowers, organic mottled patches, dappled light, no border, no seams, no objects, no text, 16-bit SNES JRPG background art, highly detailed pixel art",
+    "negative": "seam, border, grid, tile lines, dark lines, frame, vignette, repetition, text, watermark, signature, photo, smooth, 3d render, character, building, road, cliff, blue background",
+    "width": 512,
+    "height": 512,
+    "seed": 170303,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  },
+  {
+    "id": "terrain-grass-seamless",
+    "title": "宏图远征 · 全幅无缝草甸底纹（ComfyUI v2）",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, seamless tileable lush green grass meadow ground texture filling the entire frame edge to edge, top-down orthographic pixel art overworld terrain, dense short grass blades and mottled green brown patches, tiny clover and scattered small flowers, no horizon, flat continuous ground that wraps on all four edges, classic 16-bit SNES JRPG ground tile art, high detail",
+    "negative": "island, diorama, isolated tile, cutaway, border, frame, vignette, checkerboard, background, sky, tree, house, chest, rock, road, cliff, river, character, text, watermark, signature, photo, smooth, 3d render, empty border",
+    "width": 512,
+    "height": 512,
+    "seed": 170304,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+]

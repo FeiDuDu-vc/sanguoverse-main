@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <script>
+    (function () {
+      try {
+        var ua = navigator.userAgent || '';
+        var handheld = /Android|iPhone|iPad|iPod|Mobile|HarmonyOS|OpenHarmony|Tablet/i.test(ua) || (navigator.maxTouchPoints > 1 && window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+        var saved = localStorage.getItem('dsh_sg_layout');
+        var shortest = Math.min(Number(window.screen && window.screen.width) || 9999, Number(window.screen && window.screen.height) || 9999);
+        var mode = saved === 'desktop' || saved === 'mobile' ? saved : (shortest <= 700 ? 'mobile' : 'desktop');
+        if (!handheld) mode = 'desktop';
+        window.__DSH_LAYOUT__ = { handheld: handheld, mode: mode };
+        document.documentElement.dataset.layout = mode;
+        if (handheld && mode === 'desktop') {
+          var meta = document.querySelector('meta[name="viewport"]');
+          var fitScale = Math.min(1, (Number(window.screen && window.screen.width) || 1100) / 1100);
+          if (meta) meta.setAttribute('content', 'width=1100, initial-scale=' + fitScale);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="theme-color" content="#070b15">
+  <title>跨时空三国杀 · 文明对决</title>
+  <link rel="icon" href="/assets/ui/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/ui/brand-emblem.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.94.0">
+  <link rel="stylesheet" href="/css/roguelike.css?v=1.94.0">
+  <link rel="stylesheet" href="/css/roguelike-magicdoor.css?v=1.94.0">
+  <link rel="stylesheet" href="/css/hongtu.css?v=1.94.0">
+<link rel="stylesheet" href="/css/hongtu-world.css?v=1.94.0">
+<link rel="stylesheet" href="/css/tide-battle.css?v=1.94.0">
+<link rel="stylesheet" href="/css/tide-courts.css?v=1.94.0">
+<link rel="stylesheet" href="/css/tide-inventory.css?v=1.94.0">
+</head>
+<body>
+  <div id="app" aria-live="polite"></div>
+  <div id="layout-float-root"></div>
+  <div id="modal-root"></div>
+  <div id="fx-root" class="fx-root"></div>
+  <div id="toasts" class="toasts" aria-live="assertive"></div>
+  <noscript><div style="padding:40px;color:#fff;background:#0b1020">请启用 JavaScript 来游玩《跨时空三国杀》。</div></noscript>
+  <script src="/js/qrcode.min.js"></script>
+  <script src="/js/follower-talk.js?v=1.94.0"></script>
+  <script src="/js/app.js?v=1.94.0"></script>
+  <script src="/js/roguelike-data.js?v=1.94.0"></script>
+  <script src="/js/roguelike.js?v=1.94.0"></script>
+<script src="/js/hongtu-data.js?v=1.94.0"></script>
+<script src="/js/hongtu-actors.js?v=1.94.0"></script>
+<script src="/js/hongtu.js?v=1.94.0"></script>
+<script src="/js/hongtu-world-core.js?v=1.94.0"></script>
+<script src="/js/hongtu-world.js?v=1.94.0"></script>
+<script src="/js/tide-battle-core.js?v=1.94.0"></script>
+<script src="/js/tide-battle.js?v=1.94.0"></script>
+<script src="/js/tide-courts-core.js?v=1.94.0"></script>
+<script src="/js/tide-courts.js?v=1.94.0"></script>
+<script src="/js/tide-inventory-core.js?v=1.94.0"></script>
+<script src="/js/tide-inventory.js?v=1.94.0"></script>
+  <script src="/js/rl-anormal-vfx.js?v=1.94.0"></script>
+  <script type="module" src="/js/rl-pixelcore.js?v=1.94.0"></script>
+</body>
+</html>

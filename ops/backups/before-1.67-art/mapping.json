@@ -1,0 +1,198 @@
+[
+  {
+    "id": "tielutongche",
+    "source": "a69b06dc9733cc772d95ac242377301ccc5c7cd2284dcec6ba4bad77e2bb0300",
+    "sourceSize": [
+      726,
+      544
+    ],
+    "desc": "train station with steam locomotive and luggage porters",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 105658
+  },
+  {
+    "id": "dundazuoye",
+    "source": "018b5c54fe0a303a186c61e70872aa25ee4c2b754051855d600fec7bf2b8057b",
+    "sourceSize": [
+      730,
+      544
+    ],
+    "desc": "blacksmith hammering on an anvil",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 109688
+  },
+  {
+    "id": "bagongtinggong",
+    "source": "38e3c3bc7dac24ec8af3781e27308059264210d2a9b9323f491a20715c09e34c",
+    "sourceSize": [
+      732,
+      544
+    ],
+    "desc": "protesting worker with raised fist and crowd",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 106955
+  },
+  {
+    "id": "fanbudangban",
+    "source": "d151547872e6817629efec0f20937c758bf1a52b5d81c87f95ef0b610b5e6f08",
+    "sourceSize": [
+      742,
+      552
+    ],
+    "desc": "two workers holding a canvas screen",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 127952
+  },
+  {
+    "id": "zhengqitiaosu",
+    "source": "617346c0ec977256bce62a2c618ac99e98eb86ebaf1f4a845f9e2dbac1edf3a8",
+    "sourceSize": [
+      748,
+      550
+    ],
+    "desc": "steam-governor machine with large gauges",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 147853
+  },
+  {
+    "id": "jixiejianxiu",
+    "source": "88701946f1454e6f9cc631e63ab847ead4a5ebd7c08504aca70c305eaef99df6",
+    "sourceSize": [
+      752,
+      550
+    ],
+    "desc": "mechanic in hard hat with wrench inside machine hall",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 133920
+  },
+  {
+    "id": "meikuangkaicai",
+    "source": "6ffced9fe368928d72b84053769b0554f57552c740d397c59c63384027bf0bae",
+    "sourceSize": [
+      756,
+      558
+    ],
+    "desc": "miners lighting coal cart in a mine",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 127893
+  },
+  {
+    "id": "gaoyaxiefang",
+    "source": "a343690f6f0dc3ef2bc22f425d47ef961d71071633f9972d82f1b4bb99d8d1b8",
+    "sourceSize": [
+      750,
+      560
+    ],
+    "desc": "worker turning boiler pressure valve with steam",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 115135
+  },
+  {
+    "id": "gongchangmaoyan",
+    "source": "bdef6f789e2dc8bbe2ad2c0681b8decc069258fc5c6ae657ee69100120e23f46",
+    "sourceSize": [
+      770,
+      560
+    ],
+    "desc": "factory skyline with tall smoking chimneys",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 117799
+  },
+  {
+    "id": "jingjijieji",
+    "source": "e141993ec1a42e339cba274db93a5f317c4f5c80f4e57694d3a8a76ad2bcc9b2",
+    "sourceSize": [
+      746,
+      556
+    ],
+    "desc": "worried men reading stock-market news on a street",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 129401
+  },
+  {
+    "id": "guolu",
+    "source": "fbe95c752e98ef988598c0cd56f4294d34c7875c39e182432f365c30278ad764",
+    "sourceSize": [
+      870,
+      638
+    ],
+    "desc": "large red boiler with furnace and worker",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 117354
+  },
+  {
+    "id": "yunmeichexiang",
+    "source": "f772e99615608300f3db3553db9978bd72108577f1b97aeddc248d91656c1b62",
+    "sourceSize": [
+      962,
+      686
+    ],
+    "desc": "loaded coal wagon on industrial railway",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 139271
+  },
+  {
+    "id": "meiyanbiri",
+    "source": "473a33a2d18b20eb68a4ddf5480023dd78ffd7932fdd770fe18e12889eb8e111",
+    "sourceSize": [
+      814,
+      618
+    ],
+    "desc": "industrial city crowd under smoke with red flag",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 126303
+  },
+  {
+    "id": "liushuixian",
+    "source": "884bac8dc1ac08efcc0270e4733dc51604437f22cc26fb8ea1855ed30094912a",
+    "sourceSize": [
+      958,
+      698
+    ],
+    "desc": "automated factory assembly line with robotic arms",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 173247
+  }
+]

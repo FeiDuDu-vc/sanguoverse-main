@@ -1,0 +1,36 @@
+[
+  {
+    "order": 1,
+    "id": "chuniwuqi",
+    "name": "别想要了",
+    "source": "e9/e9ffe4a2ef78fe3c9d6abc190f0ea4cd0a25f735dee69fe3185a3e241c2b8872",
+    "sourceSize": [
+      950,
+      522
+    ],
+    "desc": "黑甲骑士挥剑，蓝色能量从左侧被剥离吸走",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 95643
+  },
+  {
+    "order": 2,
+    "id": "wanwubuqin",
+    "name": "万物不侵",
+    "source": "e4/e4060c7602b8f72dc0893579f44af0f98bff7cc134da977db13b2e223a89a7e2",
+    "sourceSize": [
+      766,
+      542
+    ],
+    "desc": "水墨符环与朱红法印，一笔破开万法",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 106744
+  }
+]

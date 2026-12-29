@@ -1,0 +1,342 @@
+[
+  {
+    "order": 1,
+    "id": "mingji",
+    "name": "冥击",
+    "source": "8a/8ae06b6174c0277822ac8acfd07010f3f78be18037347d36474523d90393a5b6",
+    "sourceSize": [
+      958,
+      522
+    ],
+    "desc": "胡狼头神阿努比斯挥爪击向持盾者的青绿能量",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 132908
+  },
+  {
+    "order": 2,
+    "id": "fangfan",
+    "name": "防反",
+    "source": "f1/f1f2ec0d04f26a60b6c6777332bee38e35819e331475b57ab10d0375a664c913",
+    "sourceSize": [
+      954,
+      514
+    ],
+    "desc": "蓝金头巾勇士举起华丽圆盾挡下紫色能量，身后站着木乃伊",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 133522
+  },
+  {
+    "order": 3,
+    "id": "yongshengdao",
+    "name": "永生祷",
+    "source": "ca/ca1b1b5ce3b673920dc9e0e00a5b3632b46ad3e6ccee0e09d6eec9064d0f18f0",
+    "sourceSize": [
+      952,
+      520
+    ],
+    "desc": "蓝金头巾女祭司在祭台前举起双手，托起绿色永生符光",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 154555
+  },
+  {
+    "order": 4,
+    "id": "wangji",
+    "name": "亡祭反噬",
+    "source": "62/62c586b36ffa51143638cb9305cb4eb96fd4ef0549014ba84f19bd1a9120c0b6",
+    "sourceSize": [
+      964,
+      530
+    ],
+    "desc": "黑影披风者伸手按向流血祭箱，黑绿色诅咒喷涌",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 136873
+  },
+  {
+    "order": 5,
+    "id": "tianping",
+    "name": "天平裁决",
+    "source": "6c/6c720a75d3061756aeed4081e9905a82fa608825888adcd46a45fda6cb2c9677",
+    "sourceSize": [
+      890,
+      506
+    ],
+    "desc": "阿努比斯像前的心脏与白羽天平，跪地男子被青蓝锁链缠绕",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 126589
+  },
+  {
+    "order": 6,
+    "id": "shamu",
+    "name": "沙幕封陵",
+    "source": "2c/2c7cb2087c16cb6f200e9af123f45ec58b0e082fcb282af124ac6f3836f7455e",
+    "sourceSize": [
+      784,
+      518
+    ],
+    "desc": "白袍女子召唤滚滚沙浪，封闭石柱神殿与远处书吏",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 143595
+  },
+  {
+    "order": 7,
+    "id": "wangzhezhisheng",
+    "name": "亡者之秤",
+    "source": "7c/7c7d8ccbfbdde3af8f8908cc52e69cbf326e77256b62dd96416666f2bd782403",
+    "sourceSize": [
+      934,
+      514
+    ],
+    "desc": "心脏与白羽天平前，木乃伊从地下伸出枯手",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 139818
+  },
+  {
+    "order": 8,
+    "id": "shiguanchenmian",
+    "name": "石棺沉眠",
+    "source": "76/76796472d775952bbe813c40cab8dea33d4119423228bcd12e34becea2b4d992",
+    "sourceSize": [
+      924,
+      532
+    ],
+    "desc": "石棺上沉睡的法老、青色幽灵与四道封印符绳",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 158798
+  },
+  {
+    "order": 9,
+    "id": "wangzhexingjun",
+    "name": "亡者行军",
+    "source": "85/854eb92b65e2899b145462ad5c5cf08fb4e4f7b2d9ca63d0549ed154535fcad5",
+    "sourceSize": [
+      904,
+      448
+    ],
+    "desc": "沙丘中不断爬起的木乃伊，后方持旗亡灵军队列队",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 151575
+  },
+  {
+    "order": 10,
+    "id": "jingzuixiang",
+    "name": "净罪香",
+    "source": "c8/c8f9b4c1c0b46f8746244c65b1ca0fc0fe9c2a9b9a166e4ac2d4a48133782bdf",
+    "sourceSize": [
+      952,
+      514
+    ],
+    "desc": "石柱神殿内，男子在青烟袅袅的香炉旁静坐忏悔",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 133335
+  },
+  {
+    "order": 11,
+    "id": "minglangquanzhang",
+    "name": "冥狼权杖",
+    "source": "97/97f4672f1cf7cdd5b0796f34e9a13097504ba0d29f2f5ab68d82e2226049c36e",
+    "sourceSize": [
+      890,
+      520
+    ],
+    "desc": "胡狼形阿努比斯头权杖立于发光法阵前",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 136620
+  },
+  {
+    "order": 12,
+    "id": "niebuhujia",
+    "name": "涅布护甲",
+    "source": "83/8326bd3886df6b1b6e05012e7a625bdf2bad67ee7090ebefc82e7a0217c334c2",
+    "sourceSize": [
+      888,
+      506
+    ],
+    "desc": "华丽蓝金彩珠宽领护甲悬空发光",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 176098
+  },
+  {
+    "order": 13,
+    "id": "yongshengshangguan",
+    "name": "永生圣棺",
+    "source": "d8/d8e4205d23cce9ba32be2ff927ac5d66cc68bd720b60aa6ae5889b9aab8a9602",
+    "sourceSize": [
+      848,
+      538
+    ],
+    "desc": "金色法老人形棺椁悬在神庙台座，幽灵跪拜",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 152215
+  },
+  {
+    "order": 14,
+    "id": "shengtuo",
+    "name": "圣驼坐骑",
+    "source": "d3/d32a64608a963455daa7ecb8200298b6fca3ebe73ab56d8587c9698596a2769c",
+    "sourceSize": [
+      786,
+      550
+    ],
+    "desc": "披蓝金羽翼鞍具的华丽骆驼，背景金字塔与朝阳",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 175469
+  },
+  {
+    "order": 15,
+    "id": "niluohelanfan",
+    "name": "尼罗河泛滥",
+    "source": "50/50911ff927207227986a269efa04ee59904546a15819a03f4eb72dcfc9d2032b",
+    "sourceSize": [
+      926,
+      512
+    ],
+    "desc": "阳光照耀尼罗河绿洲、金字塔、瀑布与莲花",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 185132
+  },
+  {
+    "order": 16,
+    "id": "mingjiekaimen",
+    "name": "冥界开门",
+    "source": "c0/c0bb6e16a75e684acb859061e3c253e74640ce679e68ccbbe5eadefeea6f47ad",
+    "sourceSize": [
+      924,
+      518
+    ],
+    "desc": "巨大神庙门扉打开，绿光中木乃伊走出",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 150024
+  },
+  {
+    "order": 17,
+    "id": "zhushenchenmian",
+    "name": "诸神沉眠",
+    "source": "3b/3b10be4b3e3e4bb6ea084e3c0a42464d7975391ae7851cd320d44a84904cf295",
+    "sourceSize": [
+      742,
+      540
+    ],
+    "desc": "巨大法老石像俯视沉寂废墟，持矛卫士低头守卫",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 134298
+  },
+  {
+    "order": 18,
+    "id": "falaozhaoling",
+    "name": "法老诏令",
+    "source": "fb/fbed6e96b9e7e71d938bbaae48c90c6596ba86e1107f6485633ca307c39d460c",
+    "sourceSize": [
+      898,
+      482
+    ],
+    "desc": "高台上的法老神像举手放射金光，民众跪拜",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 135969
+  },
+  {
+    "order": 19,
+    "id": "jingsixianghuo",
+    "name": "净祀香火",
+    "source": "3d/3d3f8ef88ae3cabfaec32bf866f1033fffc22a983ccd46aa6b07dae988a93aa1",
+    "sourceSize": [
+      808,
+      520
+    ],
+    "desc": "神殿绿金香炉火焰与白烟，旁边供着白花",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 141226
+  },
+  {
+    "order": 20,
+    "id": "xunzangyongzhao",
+    "name": "殉葬俑召",
+    "source": "91/91a91d29ff265c73076a2b6b24c398754b4e67c224d293d748dbf4f66ca29dd3",
+    "sourceSize": [
+      840,
+      512
+    ],
+    "desc": "太阳光环下的金甲法老神像，两侧阿努比斯像与从者",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed",
+    "cardFaceBytes": 186119
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "order": 1,
+    "id": "laishixianji",
+    "name": "来世献祭",
+    "source": "bd/bdd7d26b9f7945054146b01ec310d86e8831d2d0339535db74c944e7c6d9db42",
+    "sourceSize": [
+      888,
+      508
+    ],
+    "desc": "神殿露台香案前，法老/祭司割手滴血，香炉升起两枚绿光",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed"
+  },
+  {
+    "order": 2,
+    "id": "yueshenyushi",
+    "name": "月神谕示",
+    "source": "bb/bbe48c7dd067b2fa332f678f9e2bd39310248747e7ab235ca3ba363bde3aec5d",
+    "sourceSize": [
+      918,
+      496
+    ],
+    "desc": "夜色月下，祭台上的圆镜映出满月女神，镜面射下一道月光",
+    "out": [
+      720,
+      550
+    ],
+    "fit": "cover center, full bleed"
+  },
+  {
+    "order": 3,
+    "id": "mummy",
+    "name": "木乃伊",
+    "source": "a1/a17c69ea1d0955f242953f6ed46011ef834d7dd61b75049e9a247d08b74ddd4e",
+    "sourceSize": [
+      336,
+      548
+    ],
+    "desc": "从浅灰背景抠出木乃伊，保留透明通道（无背景）；轻微绿光随角色边缘保留。card-face为透明720×550构图；cards/mummy.png为透明裁切立绘。",
+    "outCardFacePng": [
+      720,
+      550
+    ],
+    "outCutout": [
+      251,
+      511
+    ],
+    "fit": "transparent cutout / alpha matte",
+    "cardFaceBytes": 158187,
+    "cutoutBytes": 150121
+  }
+]

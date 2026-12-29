@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="玄枢阵盘">
+  <defs>
+    <radialGradient id="bg" cx="42%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#34444d"/>
+      <stop offset="0.55" stop-color="#101b25"/>
+      <stop offset="1" stop-color="#050a11"/>
+    </radialGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe3a3"/>
+      <stop offset="0.42" stop-color="#c28a46"/>
+      <stop offset="1" stop-color="#604020"/>
+    </linearGradient>
+    <radialGradient id="core" cx="45%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#42666a"/>
+      <stop offset="0.55" stop-color="#173139"/>
+      <stop offset="1" stop-color="#07131c"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="100" cy="100" r="94" fill="#03080d" opacity=".8"/>
+  <g transform="translate(100 100)" fill="url(#bronze)" stroke="#f3d48d" stroke-width="1.5">
+    <rect x="-12" y="-92" width="24" height="22" rx="5"/>
+    <rect x="-12" y="70" width="24" height="22" rx="5"/>
+    <rect x="-92" y="-12" width="22" height="24" rx="5"/>
+    <rect x="70" y="-12" width="22" height="24" rx="5"/>
+    <g transform="rotate(45)">
+      <rect x="-11" y="-88" width="22" height="20" rx="5"/>
+      <rect x="-11" y="68" width="22" height="20" rx="5"/>
+      <rect x="-88" y="-11" width="20" height="22" rx="5"/>
+      <rect x="68" y="-11" width="20" height="22" rx="5"/>
+    </g>
+  </g>
+
+  <circle cx="100" cy="100" r="76" fill="url(#bg)" stroke="url(#bronze)" stroke-width="5"/>
+  <circle cx="100" cy="100" r="68" fill="none" stroke="#e9c47e" stroke-opacity=".52" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <g transform="translate(100 100)" stroke="#f8d68d" stroke-width="4" stroke-linecap="square" opacity=".88">
+    <g id="trigram"><path d="M-40 -8 H-12 M-40 0 H-26 M-12 0 H-4 M-40 8 H-4" fill="none"/><path d="M0 -8 H12 M20 -8 H40 M0 0 H8 M20 0 H40 M0 8 H40" fill="none"/></g>
+    <use href="#trigram" transform="rotate(45)"/>
+    <use href="#trigram" transform="rotate(90)"/>
+    <use href="#trigram" transform="rotate(135)"/>
+    <use href="#trigram" transform="rotate(180)"/>
+    <use href="#trigram" transform="rotate(225)"/>
+    <use href="#trigram" transform="rotate(270)"/>
+    <use href="#trigram" transform="rotate(315)"/>
+  </g>
+
+  <circle cx="100" cy="100" r="35" fill="url(#core)" stroke="#f2d28c" stroke-width="3"/>
+  <circle cx="100" cy="100" r="30" fill="none" stroke="#8ee6df" stroke-opacity=".42" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="100" y="114" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', serif" font-size="39" font-weight="800" fill="#ffe6ab">枢</text>
+  <circle cx="100" cy="100" r="79" fill="none" stroke="#7fe3e6" stroke-opacity=".25" stroke-width="1"/>
+  <circle cx="100" cy="100" r="5" fill="#ffe5a0"/>
+</svg>

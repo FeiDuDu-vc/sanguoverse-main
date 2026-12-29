@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Godot editor MCP",
+    "description": "Connects the local Godot 4.7.2 editor through the @coding-solo/godot-mcp stdio server. Tools are loaded on demand as mcp__godot__*.",
+    "detail": "docs/DETAIL.md"
+  }
+}

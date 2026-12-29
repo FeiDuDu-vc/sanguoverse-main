@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "job_id": "terrain-grass-seamless",
+  "title": "宏图远征 · 全幅无缝草甸底纹（ComfyUI v2）",
+  "prompt_id": "4f2e117d-7762-49f6-bdc9-6d2b79d4c558",
+  "elapsed_seconds": 401.83,
+  "finished_at_unix": 1797916648.0093808,
+  "images": [
+    {
+      "filename": "terrain-grass-seamless-raw_00001_.png",
+      "subfolder": "pixel-art-tests\\terrain-grass-seamless",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "7",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-grass-seamless\\terrain-grass-seamless-raw_00001_.png"
+    },
+    {
+      "filename": "terrain-grass-seamless-crisp_00001_.png",
+      "subfolder": "pixel-art-tests\\terrain-grass-seamless",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 512
+      },
+      "node_id": "10",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-grass-seamless\\terrain-grass-seamless-crisp_00001_.png"
+    }
+  ],
+  "output_paths": [
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-grass-seamless\\terrain-grass-seamless-raw_00001_.png",
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\terrain-grass-seamless\\terrain-grass-seamless-crisp_00001_.png"
+  ],
+  "api_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\terrain-grass-seamless.api.json",
+  "ui_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\terrain-grass-seamless.ui.json",
+  "job": {
+    "id": "terrain-grass-seamless",
+    "title": "宏图远征 · 全幅无缝草甸底纹（ComfyUI v2）",
+    "checkpoint": "Public-Prompts-Pixel-Model.ckpt",
+    "loras": [],
+    "positive": "16bitscene, seamless tileable lush green grass meadow ground texture filling the entire frame edge to edge, top-down orthographic pixel art overworld terrain, dense short grass blades and mottled green brown patches, tiny clover and scattered small flowers, no horizon, flat continuous ground that wraps on all four edges, classic 16-bit SNES JRPG ground tile art, high detail",
+    "negative": "island, diorama, isolated tile, cutaway, border, frame, vignette, checkerboard, background, sky, tree, house, chest, rock, road, cliff, river, character, text, watermark, signature, photo, smooth, 3d render, empty border",
+    "width": 512,
+    "height": 512,
+    "seed": 170304,
+    "steps": 20,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 128
+  }
+}

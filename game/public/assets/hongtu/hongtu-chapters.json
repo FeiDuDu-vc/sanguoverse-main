@@ -1,0 +1,587 @@
+{
+ "chapters": [
+  {
+   "num": "第一章",
+   "title": "残墟交界 · 初潮之畔",
+   "goal": "攻克中央【时痕界碑】，击败驻守的时墟守卫。",
+   "story": "潮声漫过界碑，陌生文明第一次照面。沿着古道前进，占领矿点，壮大军队。",
+   "say": "从营地出发，沿着石路穿过大地图；镜头会跟随英雄前进。",
+   "start": {
+    "c": 8,
+    "r": 8
+   },
+   "terrain": [
+    "GHHGGGGGGGGGGWWWWW",
+    "HHHGGGGGGGGGGWWWWW",
+    "HGGGFFGRFGGFRWRRRW",
+    "HHHGFFGRFGGGRGRGGG",
+    "HHHGFFGRRFGGRGRFFF",
+    "XGGGFFFGRGFFRGRFWW",
+    "GGGGFRRRRGRRRRRFWW",
+    "GGGGFRGFRRRFHHRHWW",
+    "SSSSSSSSRRGHHHGGWW",
+    "SSSSSSSRRGGHHGHHWW",
+    "SSSSSSSSSXGGGGGXXW",
+    "SSSSSSSSSGGGGGGGWX"
+   ],
+   "sites": [
+    {
+     "kind": "town",
+     "c": 8,
+     "r": 8,
+     "name": "初潮营地"
+    },
+    {
+     "kind": "mine",
+     "c": 7,
+     "r": 9,
+     "name": "金矿",
+     "res": "gold",
+     "income": 1250
+    },
+    {
+     "kind": "mine",
+     "c": 5,
+     "r": 6,
+     "name": "伐木场",
+     "res": "wood",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 10,
+     "r": 7,
+     "name": "采石场",
+     "res": "stone",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 14,
+     "r": 6,
+     "name": "珊瑚泉眼",
+     "res": "gem",
+     "income": 1
+    },
+    {
+     "kind": "mine",
+     "c": 7,
+     "r": 2,
+     "name": "炼金残炉",
+     "res": "alch",
+     "income": 1
+    },
+    {
+     "kind": "shrine",
+     "c": 12,
+     "r": 4,
+     "name": "疗愈圣泉",
+     "effect": {
+      "def": 1
+     },
+     "desc": "永久防御 +1"
+    },
+    {
+     "kind": "shrine",
+     "c": 8,
+     "r": 4,
+     "name": "古观星台",
+     "effect": {
+      "atk": 1
+     },
+     "desc": "永久攻击 +1"
+    },
+    {
+     "kind": "treasure",
+     "c": 8,
+     "r": 6,
+     "name": "沉船宝藏",
+     "reward": {
+      "gold": 220,
+      "gem": 1
+     }
+    },
+    {
+     "kind": "enemy",
+     "c": 12,
+     "r": 2,
+     "name": "沙丘游魂",
+     "civ": "eg",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 12,
+     "r": 6,
+     "name": "珊瑚礁游猎",
+     "civ": "tide",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 7,
+     "r": 4,
+     "name": "古道侦察队",
+     "civ": "cn",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 14,
+     "r": 4,
+     "name": "锅炉巡行兵",
+     "civ": "ind",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 5,
+     "r": 7,
+     "name": "流亡劫掠团",
+     "civ": "ind",
+     "rank": "normal"
+    },
+    {
+     "kind": "artifact",
+     "c": 14,
+     "r": 7,
+     "name": "天平羽饰",
+     "tileName": "天平羽饰",
+     "civ": "eg",
+     "rank": "elite",
+     "artifact": "天平羽饰",
+     "bonus": {
+      "atk": 2,
+      "def": 1
+     },
+     "desc": "史诗神器：英雄攻击 +2，防御 +1。"
+    },
+    {
+     "kind": "boss",
+     "c": 16,
+     "r": 2,
+     "name": "时痕界碑的守卫",
+     "tileName": "时痕界碑",
+     "civ": "chrono",
+     "rank": "boss"
+    },
+    {
+     "kind": "oasis",
+     "c": 9,
+     "r": 8,
+     "name": "时砂绿洲",
+     "desc": "灵蔓环抱的砂岩小岛，古树、绿草与旧宝箱静静相接。"
+    }
+   ]
+  },
+  {
+   "num": "第二章",
+   "title": "时裂长河 · 古陆分争",
+   "goal": "控制长河上的时序锚点，击败守锚的艾诺尔分身。",
+   "story": "大河把古陆切开。渡口、断桥与浮空残墟之间，新的战旗正在升起。",
+   "say": "浅海行军消耗 3 点行动力；在渡口整军再出发。",
+   "start": {
+    "c": 8,
+    "r": 8
+   },
+   "terrain": [
+    "XXFFFFFGWWWGGGGGGX",
+    "FFFFGGFFFWWWGGGGGG",
+    "FGFFFRFFRRRWWGGGGG",
+    "GFFGFRGGRGWWWGGGGG",
+    "HGGGHRGGRWWWRRRRRG",
+    "HHGHHRGGRWWGRGGGGG",
+    "GGGGGRRRRWGGRRRRRG",
+    "SSSSSGWWRGGGRGRGRG",
+    "SSSSSGWRRRGGRGHHRG",
+    "SSSSSGWRWRRRRGHHRG",
+    "SSSSSGGWWWGGHHGGHH",
+    "XSSSSGGGWWWGHHHHHX"
+   ],
+   "sites": [
+    {
+     "kind": "town",
+     "c": 8,
+     "r": 8,
+     "name": "渡口营城"
+    },
+    {
+     "kind": "mine",
+     "c": 5,
+     "r": 4,
+     "name": "机括工坊",
+     "res": "gold",
+     "income": 1250
+    },
+    {
+     "kind": "mine",
+     "c": 5,
+     "r": 6,
+     "name": "煤场",
+     "res": "wood",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 8,
+     "r": 6,
+     "name": "矿坑",
+     "res": "stone",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 12,
+     "r": 9,
+     "name": "残墟刻钟",
+     "res": "gem",
+     "income": 1
+    },
+    {
+     "kind": "mine",
+     "c": 14,
+     "r": 4,
+     "name": "炼金井",
+     "res": "alch",
+     "income": 1
+    },
+    {
+     "kind": "shrine",
+     "c": 8,
+     "r": 4,
+     "name": "勇士石碑",
+     "effect": {
+      "atk": 1
+     },
+     "desc": "永久攻击 +1"
+    },
+    {
+     "kind": "shrine",
+     "c": 12,
+     "r": 4,
+     "name": "风语高地",
+     "effect": {
+      "mp": 1
+     },
+     "desc": "永久行动力 +1"
+    },
+    {
+     "kind": "treasure",
+     "c": 10,
+     "r": 9,
+     "name": "藏书阁",
+     "reward": {
+      "gold": 260,
+      "gem": 1
+     }
+    },
+    {
+     "kind": "enemy",
+     "c": 10,
+     "r": 2,
+     "name": "河岸矛卫",
+     "civ": "eg",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 14,
+     "r": 6,
+     "name": "逆流游猎",
+     "civ": "tide",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 14,
+     "r": 7,
+     "name": "裂隙猎手",
+     "civ": "chrono",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 7,
+     "r": 9,
+     "name": "林间伏兵",
+     "civ": "cn",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 16,
+     "r": 9,
+     "name": "渡口伏击",
+     "civ": "ind",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 5,
+     "r": 2,
+     "name": "旧陆游荡者",
+     "civ": "chrono",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 16,
+     "r": 6,
+     "name": "锚点哨兵",
+     "civ": "tide",
+     "rank": "normal"
+    },
+    {
+     "kind": "artifact",
+     "c": 12,
+     "r": 6,
+     "name": "星枢虎符",
+     "tileName": "星枢虎符",
+     "civ": "cn",
+     "rank": "elite",
+     "artifact": "星枢虎符",
+     "bonus": {
+      "atk": 1,
+      "def": 1,
+      "mp": 1
+     },
+     "desc": "史诗神器：英雄攻击 +1，防御 +1，行动力 +1。"
+    },
+    {
+     "kind": "boss",
+     "c": 16,
+     "r": 4,
+     "name": "时裂长河的艾诺尔分身",
+     "tileName": "时序锚点",
+     "civ": "chrono",
+     "rank": "boss"
+    },
+    {
+     "kind": "oasis",
+     "c": 9,
+     "r": 8,
+     "name": "时砂绿洲",
+     "desc": "灵蔓环抱的砂岩小岛，古树、绿草与旧宝箱静静相接。"
+    }
+   ]
+  },
+  {
+   "num": "第三章",
+   "title": "万刻穹墟 · 天平终局",
+   "goal": "抵达万刻穹墟，击败【时序本源】。",
+   "story": "破碎的时间残柱浮在半空。停摆的钟塔下，所有文明的命运都压在同一副天平上。",
+   "say": "这是远征的最后一段。浮空裂隙会吞噬行动力，每一步都要算清。",
+   "start": {
+    "c": 8,
+    "r": 8
+   },
+   "terrain": [
+    "GHHHGGHGHXGFGGGGGG",
+    "GXHGHHFHHGFGGGHGHG",
+    "FFFHHGHRRGGGRRRGGH",
+    "GGGGGHFRGGGHRGGGFG",
+    "GGGGGRFRHGRRRHHFFG",
+    "GGGGGRHRHFGGRGGHXX",
+    "GGGHGRRRRGGFRFGFGH",
+    "XFFHGRFGRRRRRRRGGG",
+    "GGGFGFGGRRFFGSRSSS",
+    "HGGFGRRRRRRSSFRSSS",
+    "GFGGGGGGGGFFSSGSSS",
+    "GGHGFGGGHGGSFFGSXS"
+   ],
+   "sites": [
+    {
+     "kind": "town",
+     "c": 8,
+     "r": 8,
+     "name": "万刻前哨"
+    },
+    {
+     "kind": "mine",
+     "c": 5,
+     "r": 7,
+     "name": "时隙金矿",
+     "res": "gold",
+     "income": 1250
+    },
+    {
+     "kind": "mine",
+     "c": 8,
+     "r": 7,
+     "name": "星陨矿坑",
+     "res": "stone",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 12,
+     "r": 7,
+     "name": "钟塔林场",
+     "res": "wood",
+     "income": 2
+    },
+    {
+     "kind": "mine",
+     "c": 5,
+     "r": 4,
+     "name": "晶屑矿",
+     "res": "gem",
+     "income": 1
+    },
+    {
+     "kind": "mine",
+     "c": 10,
+     "r": 9,
+     "name": "大熔炉",
+     "res": "alch",
+     "income": 1
+    },
+    {
+     "kind": "shrine",
+     "c": 7,
+     "r": 2,
+     "name": "古钟残碑",
+     "effect": {
+      "atk": 1
+     },
+     "desc": "永久攻击 +1"
+    },
+    {
+     "kind": "shrine",
+     "c": 12,
+     "r": 2,
+     "name": "静墟风眼",
+     "effect": {
+      "mp": 1
+     },
+     "desc": "永久行动力 +1"
+    },
+    {
+     "kind": "shrine",
+     "c": 10,
+     "r": 7,
+     "name": "时砂圣泉",
+     "effect": {
+      "def": 1
+     },
+     "desc": "永久防御 +1"
+    },
+    {
+     "kind": "treasure",
+     "c": 7,
+     "r": 9,
+     "name": "时之匣",
+     "reward": {
+      "gold": 320,
+      "gem": 2,
+      "alch": 1
+     }
+    },
+    {
+     "kind": "enemy",
+     "c": 8,
+     "r": 2,
+     "name": "穹墟傀儡",
+     "civ": "ind",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 14,
+     "r": 2,
+     "name": "封时哨兵",
+     "civ": "chrono",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 5,
+     "r": 6,
+     "name": "裂隙游骑",
+     "civ": "tide",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 7,
+     "r": 6,
+     "name": "沉砂白骨",
+     "civ": "eg",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 12,
+     "r": 4,
+     "name": "钟塔机关",
+     "civ": "cn",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 12,
+     "r": 6,
+     "name": "时砂幻影",
+     "civ": "chrono",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 5,
+     "r": 9,
+     "name": "浮空游魂",
+     "civ": "eg",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 8,
+     "r": 9,
+     "name": "灰烬战车",
+     "civ": "ind",
+     "rank": "normal"
+    },
+    {
+     "kind": "enemy",
+     "c": 14,
+     "r": 9,
+     "name": "残柱守卫",
+     "civ": "cn",
+     "rank": "normal"
+    },
+    {
+     "kind": "artifact",
+     "c": 14,
+     "r": 7,
+     "name": "万刻钟摆",
+     "tileName": "万刻钟摆",
+     "civ": "chrono",
+     "rank": "elite",
+     "artifact": "万刻钟摆",
+     "bonus": {
+      "atk": 2,
+      "def": 2,
+      "mp": 1
+     },
+     "desc": "远征神器：英雄攻击 +2，防御 +2，行动力 +1。"
+    },
+    {
+     "kind": "boss",
+     "c": 10,
+     "r": 4,
+     "name": "时序本源",
+     "tileName": "时序本源",
+     "civ": "chrono",
+     "rank": "boss"
+    },
+    {
+     "kind": "oasis",
+     "c": 9,
+     "r": 8,
+     "name": "时砂绿洲",
+     "desc": "灵蔓环抱的砂岩小岛，古树、绿草与旧宝箱静静相接。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GamRef 游戏界面参考 MCP",
+    "description": "用 OAuth 注册 gamref.com/api/mcp 的托管 MCP，工具按需加载；需要 GamRef Pro 套餐并在浏览器完成授权后才会连接。",
+    "detail": "docs/DETAIL.md"
+  }
+}

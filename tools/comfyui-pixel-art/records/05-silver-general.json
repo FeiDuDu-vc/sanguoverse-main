@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "job_id": "05-silver-general",
+  "title": "银甲女将",
+  "prompt_id": "c3126fb9-23ce-4317-b28d-5b6390cb7c70",
+  "elapsed_seconds": 387.17,
+  "finished_at_unix": 1797916026.5085778,
+  "images": [
+    {
+      "filename": "05-silver-general-raw_00001_.png",
+      "subfolder": "pixel-art-tests\\05-silver-general",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 768
+      },
+      "node_id": "8",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\05-silver-general\\05-silver-general-raw_00001_.png"
+    },
+    {
+      "filename": "05-silver-general-crisp_00001_.png",
+      "subfolder": "pixel-art-tests\\05-silver-general",
+      "type": "output",
+      "metadata": {
+        "kind": "image",
+        "width": 512,
+        "height": 768
+      },
+      "node_id": "11",
+      "path": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\05-silver-general\\05-silver-general-crisp_00001_.png"
+    }
+  ],
+  "output_paths": [
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\05-silver-general\\05-silver-general-raw_00001_.png",
+    "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\outputs\\pixel-art-tests\\05-silver-general\\05-silver-general-crisp_00001_.png"
+  ],
+  "api_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\05-silver-general.api.json",
+  "ui_workflow": "D:\\跨时空三国杀\\tools\\comfyui-pixel-art\\workflows\\local\\05-silver-general.ui.json",
+  "job": {
+    "id": "05-silver-general",
+    "title": "银甲女将",
+    "checkpoint": "DreamShaper_8_pruned.safetensors",
+    "loras": [
+      {
+        "name": "pixel-portrait-v1.safetensors",
+        "strength_model": 0.8,
+        "strength_clip": 0.8
+      }
+    ],
+    "positive": "portrait of a silver-armored Chinese general with a red cloak, snow covered mountain fortress, golden dawn, game art",
+    "negative": "blurry, smooth, photo, photorealistic, 3d render, vector art, text, watermark, signature, lowres, jpeg artifacts, deformed",
+    "width": 512,
+    "height": 768,
+    "seed": 170505,
+    "steps": 22,
+    "cfg": 7.0,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "pixel_size": 64,
+    "pixel_width": 64,
+    "pixel_height": 96
+  }
+}

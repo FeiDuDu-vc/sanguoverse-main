@@ -1,0 +1,50 @@
+[
+  {
+    "run_id": "01-red-cliffs",
+    "slug": "01-moonlit-tower-ship",
+    "title_zh": "月夜楼船",
+    "title_en": "Moonlit Tower Ship",
+    "badge": "ALL-IN-ONE · 16BITSCENE",
+    "caption": "星月、云层与海浪之间的一艘古帆船。All-In-One Pixel Model 的 16bitscene 一次出图，是六张中轮廓最干净的 16-bit 场景样本。"
+  },
+  {
+    "run_id": "02-peach-gate",
+    "slug": "02-palace-above-clouds",
+    "title_zh": "云阙天门",
+    "title_en": "Palace Above the Clouds",
+    "badge": "ALL-IN-ONE · 16BITSCENE",
+    "caption": "粉云、重檐与长阶构成高饱和东方宫殿，色彩冲击力最强。左上角出现模型生成的伪文字装饰，不宜直接当成品文字资产。"
+  },
+  {
+    "run_id": "03-neon-changan",
+    "slug": "03-neon-pavilion-in-rain",
+    "title_zh": "霓虹古阁",
+    "title_en": "Neon Pavilion in the Rain",
+    "badge": "ALL-IN-ONE · 16BITSCENE",
+    "caption": "飞檐朱柱、灯牌与积水倒影叠成雨夜街景，是最接近赛博古都方向的一张；重抖动颗粒也最明显。"
+  },
+  {
+    "run_id": "04-guandao-general",
+    "slug": "04-green-dragon-general",
+    "title_zh": "青龙武将",
+    "title_en": "Green Dragon General",
+    "badge": "ALL-IN-ONE · PIXELSPRITE",
+    "caption": "pixelsprite 模式稳定给出完整站姿、绿金甲与长须，但兵器和面部细节偏糊，更适合做角色方向草图而非直接入游戏的最终素材。"
+  },
+  {
+    "run_id": "05-silver-general",
+    "slug": "05-general-of-snow-ridge",
+    "title_zh": "雪岭将军",
+    "title_en": "General of the Snow Ridge",
+    "badge": "DREAMSHAPER · PIXEL PORTRAIT",
+    "caption": "DreamShaper 8 + Pixel Portrait v1（0.8），64×96 逻辑像素再放大 8 倍。侧脸和雪岭层次最完整，但成品是红帽红披风男性，未按原提示呈现银甲女将，故按实际画面改名。"
+  },
+  {
+    "run_id": "06-lantern-palace",
+    "slug": "06-lantern-palace-reflections",
+    "title_zh": "灯影宫阙",
+    "title_en": "Lantern-lit Palace Reflections",
+    "badge": "DREAMSHAPER · REDMOND 15V",
+    "caption": "DreamShaper 8 + PixelArtRedmond 15V（0.8）、20 步。青绿夜色、朱红灯柱和水面倒影最协调，是六张中最接近可直接用作气氛图的一张。"
+  }
+]

@@ -1,0 +1,2418 @@
+{
+  "users": [
+    {
+      "id": "u_4a5a063d74ad",
+      "username": "vc",
+      "salt": "f8a78c1065907d45d1e303cf",
+      "hash": "24268fa9e9ac9e83b3ef0b3a183e9b4244fdef6913fedaa6473f807e2cc57b90",
+      "tutorialDone": true,
+      "starterCiv": "eg",
+      "coins": 195,
+      "collection": {
+        "cards": {},
+        "followers": {
+          "shiguzhe": 1,
+          "xinshiya": 1
+        }
+      },
+      "showcase": {
+        "cards": [],
+        "follower": "shiguzhe"
+      },
+      "decks": [
+        {
+          "id": "pre_cn_rush",
+          "name": "快攻爆发套",
+          "civ": "cn",
+          "heroId": "machao",
+          "cards": [
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "jiedongfeng",
+              2
+            ],
+            [
+              "jiguangliannu",
+              2
+            ],
+            [
+              "liaoyuandongfeng",
+              1
+            ],
+            [
+              "muniuliuma",
+              1
+            ],
+            [
+              "muyuan",
+              1
+            ],
+            [
+              "pozhensuo",
+              6
+            ],
+            [
+              "shennongdan",
+              4
+            ],
+            [
+              "sinan",
+              1
+            ],
+            [
+              "taijibu",
+              4
+            ],
+            [
+              "taijinizhuan",
+              2
+            ],
+            [
+              "tieqichongzhen",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "weiweijiuzhao",
+              2
+            ],
+            [
+              "xueshi",
+              1
+            ],
+            [
+              "yinghuoshouxin",
+              1
+            ],
+            [
+              "yinyangdaoxuan",
+              1
+            ],
+            [
+              "yinyangjing",
+              1
+            ]
+          ],
+          "createdAt": 1797613322955,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_eg_ritual",
+          "name": "圣仪续航套",
+          "civ": "eg",
+          "heroId": "ramesses",
+          "cards": [
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "fangfan",
+              5
+            ],
+            [
+              "jingsixianghuo",
+              2
+            ],
+            [
+              "mingji",
+              5
+            ],
+            [
+              "mingjiekaimen",
+              1
+            ],
+            [
+              "minglangquanzhang",
+              1
+            ],
+            [
+              "niebuhujia",
+              1
+            ],
+            [
+              "niluohelanfan",
+              1
+            ],
+            [
+              "shamu",
+              2
+            ],
+            [
+              "tianping",
+              2
+            ],
+            [
+              "wangji",
+              3
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "xunzangyongzhao",
+              2
+            ],
+            [
+              "yongshengdao",
+              4
+            ],
+            [
+              "yongshengshangguan",
+              1
+            ],
+            [
+              "zhushenchenmian",
+              1
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_ind_steam",
+          "name": "蒸汽机械套",
+          "civ": "ind",
+          "heroId": "watt",
+          "cards": [
+            [
+              "bagongtinggong",
+              2
+            ],
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "dawufengsuo",
+              2
+            ],
+            [
+              "dundazuoye",
+              6
+            ],
+            [
+              "fanbudangban",
+              5
+            ],
+            [
+              "gaoyaxiefang",
+              2
+            ],
+            [
+              "gongchangmaoyan",
+              1
+            ],
+            [
+              "guolu",
+              1
+            ],
+            [
+              "jingjijieji",
+              1
+            ],
+            [
+              "jixiejianxiu",
+              2
+            ],
+            [
+              "maizhoubuji",
+              3
+            ],
+            [
+              "meikuangkaicai",
+              2
+            ],
+            [
+              "tielutongche",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "yunmeichexiang",
+              1
+            ],
+            [
+              "zhengqichui",
+              1
+            ],
+            [
+              "zhutiebanjia",
+              1
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        }
+      ],
+      "decksRevision": 6,
+      "achievements": {
+        "no_damage_win": 1797608532609,
+        "fast_win": 1797608532609
+      },
+      "cosmetics": {
+        "frame": null,
+        "followerSkin": null
+      },
+      "quickChat": null,
+      "gauntlet": {
+        "runs": 2,
+        "clears": 0,
+        "battles": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "bestStreak": 1,
+        "maxClearedCount": 0,
+        "totalCoins": 105
+      },
+      "stats": {
+        "games": 5,
+        "wins": 4,
+        "losses": 1,
+        "draws": 0,
+        "damageDealt": 32,
+        "damageTaken": 12,
+        "maxHit": 15,
+        "healing": 2,
+        "fullHpKills": 0,
+        "cardsPlayed": 48,
+        "skillsUsed": 4,
+        "resourcesGained": 6,
+        "mummiesSummoned": 0,
+        "kills": 4,
+        "defenses": 5,
+        "rounds": 23,
+        "tomatoesThrown": 3,
+        "tomatoesReceived": 0,
+        "eggsThrown": 5,
+        "eggsReceived": 0,
+        "ratingSum": 356,
+        "ratingCount": 5,
+        "starSum": 12,
+        "starCount": 5,
+        "threeStarGames": 3
+      },
+      "history": [
+        {
+          "id": "solo_cf6c27ec91",
+          "at": 1797610813741,
+          "mode": "gauntlet",
+          "online": false,
+          "result": "win",
+          "team": "A",
+          "role": null,
+          "heroId": "kelvren",
+          "civ": "chrono",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 12,
+          "durationMs": 609755,
+          "alive": true,
+          "stats": {
+            "damageDealt": 5,
+            "damageTaken": 1,
+            "maxHit": 2,
+            "healing": 1,
+            "cardsPlayed": 23,
+            "skillsUsed": 2,
+            "resourcesGained": 0,
+            "mummiesSummoned": 0,
+            "kills": 1,
+            "defenses": 2,
+            "tomatoesThrown": 0,
+            "tomatoesReceived": 0,
+            "eggsThrown": 0,
+            "eggsReceived": 0
+          },
+          "rating": 80,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "钟鸣",
+              "heroId": "ainuoer",
+              "civ": "chrono",
+              "isAI": true
+            }
+          ],
+          "stars": 2,
+          "starDetail": {
+            "stars": 2,
+            "won": true,
+            "draw": false,
+            "alive": true,
+            "highHp": true,
+            "fast": false,
+            "noDamage": false,
+            "perfCount": 1,
+            "third": false,
+            "rounds": 12,
+            "labels": [
+              "胜利",
+              "存活",
+              "余力充足",
+              "持久战",
+              "有承伤"
+            ]
+          },
+          "gauntletStage": 1,
+          "gauntletTotal": 4,
+          "achievementsUnlocked": [],
+          "coinsEarned": 100
+        },
+        {
+          "id": "solo_fd424d22af",
+          "at": 1797609539285,
+          "mode": "gauntlet",
+          "online": false,
+          "result": "loss",
+          "team": "A",
+          "role": null,
+          "heroId": "machao",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 3,
+          "durationMs": 61246,
+          "alive": false,
+          "stats": {
+            "damageDealt": 0,
+            "damageTaken": 5,
+            "maxHit": 0,
+            "healing": 1,
+            "cardsPlayed": 7,
+            "skillsUsed": 1,
+            "resourcesGained": 2,
+            "mummiesSummoned": 0,
+            "kills": 0,
+            "defenses": 0,
+            "tomatoesThrown": 1,
+            "tomatoesReceived": 0,
+            "eggsThrown": 2,
+            "eggsReceived": 0
+          },
+          "rating": 41,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "布鲁内尔",
+              "heroId": "stephenson",
+              "civ": "ind",
+              "isAI": true
+            }
+          ],
+          "stars": 1,
+          "starDetail": {
+            "stars": 1,
+            "won": false,
+            "draw": false,
+            "alive": false,
+            "highHp": false,
+            "fast": true,
+            "noDamage": false,
+            "perfCount": 1,
+            "third": false,
+            "rounds": 3,
+            "labels": [
+              "落败",
+              "阵亡",
+              "体力不足",
+              "速战",
+              "有承伤"
+            ]
+          },
+          "gauntletStage": 1,
+          "gauntletTotal": 4,
+          "achievementsUnlocked": [],
+          "coinsEarned": 5
+        },
+        {
+          "id": "solo_e00ab03992",
+          "at": 1797609433804,
+          "mode": "1v1",
+          "online": false,
+          "result": "win",
+          "team": "A",
+          "role": null,
+          "heroId": "machao",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 2,
+          "durationMs": 48656,
+          "alive": true,
+          "stats": {
+            "damageDealt": 8,
+            "damageTaken": 3,
+            "maxHit": 4,
+            "healing": 0,
+            "cardsPlayed": 4,
+            "skillsUsed": 0,
+            "resourcesGained": 2,
+            "mummiesSummoned": 0,
+            "kills": 1,
+            "defenses": 1,
+            "tomatoesThrown": 0,
+            "tomatoesReceived": 0,
+            "eggsThrown": 0,
+            "eggsReceived": 0
+          },
+          "rating": 77,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "纽科门",
+              "heroId": "watt",
+              "civ": "ind",
+              "isAI": true
+            }
+          ],
+          "stars": 3,
+          "starDetail": {
+            "stars": 3,
+            "won": true,
+            "draw": false,
+            "alive": true,
+            "highHp": true,
+            "fast": true,
+            "noDamage": false,
+            "perfCount": 2,
+            "third": true,
+            "rounds": 2,
+            "labels": [
+              "胜利",
+              "存活",
+              "余力充足",
+              "速战",
+              "有承伤"
+            ]
+          },
+          "achievementsUnlocked": [],
+          "coinsEarned": 100
+        },
+        {
+          "id": "solo_4ef9d1606e",
+          "at": 1797609240325,
+          "mode": "1v1",
+          "online": false,
+          "result": "win",
+          "team": "A",
+          "role": null,
+          "heroId": "machao",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 5,
+          "durationMs": 115700,
+          "alive": true,
+          "stats": {
+            "damageDealt": 15,
+            "damageTaken": 3,
+            "maxHit": 5,
+            "healing": 0,
+            "cardsPlayed": 12,
+            "skillsUsed": 1,
+            "resourcesGained": 2,
+            "mummiesSummoned": 0,
+            "kills": 1,
+            "defenses": 2,
+            "tomatoesThrown": 2,
+            "tomatoesReceived": 0,
+            "eggsThrown": 3,
+            "eggsReceived": 0
+          },
+          "rating": 89,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "墨翟",
+              "heroId": "wolong",
+              "civ": "cn",
+              "isAI": true
+            }
+          ],
+          "stars": 3,
+          "starDetail": {
+            "stars": 3,
+            "won": true,
+            "draw": false,
+            "alive": true,
+            "highHp": true,
+            "fast": true,
+            "noDamage": false,
+            "perfCount": 2,
+            "third": true,
+            "rounds": 5,
+            "labels": [
+              "胜利",
+              "存活",
+              "余力充足",
+              "速战",
+              "有承伤"
+            ]
+          },
+          "achievementsUnlocked": [],
+          "coinsEarned": 100
+        },
+        {
+          "id": "solo_84ce553e72",
+          "at": 1797608532608,
+          "mode": "1v1",
+          "online": false,
+          "result": "win",
+          "team": "A",
+          "role": null,
+          "heroId": "machao",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 1,
+          "durationMs": 16477,
+          "alive": true,
+          "stats": {
+            "damageDealt": 4,
+            "damageTaken": 0,
+            "maxHit": 4,
+            "healing": 0,
+            "cardsPlayed": 2,
+            "skillsUsed": 0,
+            "resourcesGained": 0,
+            "mummiesSummoned": 0,
+            "kills": 1,
+            "defenses": 0,
+            "tomatoesThrown": 0,
+            "tomatoesReceived": 0,
+            "eggsThrown": 0,
+            "eggsReceived": 0
+          },
+          "rating": 69,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "布鲁内尔",
+              "heroId": "akmonte",
+              "civ": "ind",
+              "isAI": true
+            }
+          ],
+          "stars": 3,
+          "starDetail": {
+            "stars": 3,
+            "won": true,
+            "draw": false,
+            "alive": true,
+            "highHp": true,
+            "fast": true,
+            "noDamage": true,
+            "perfCount": 3,
+            "third": true,
+            "rounds": 1,
+            "labels": [
+              "胜利",
+              "存活",
+              "余力充足",
+              "速战",
+              "无伤"
+            ]
+          },
+          "achievementsUnlocked": [
+            "no_damage_win",
+            "fast_win"
+          ],
+          "coinsEarned": 100
+        }
+      ],
+      "byCiv": {
+        "cn": {
+          "games": 4,
+          "wins": 3,
+          "losses": 1,
+          "draws": 0,
+          "damageDealt": 27,
+          "damageTaken": 11,
+          "maxHit": 13,
+          "healing": 1,
+          "fullHpKills": 0,
+          "cardsPlayed": 25,
+          "skillsUsed": 2,
+          "resourcesGained": 6,
+          "mummiesSummoned": 0,
+          "kills": 3,
+          "defenses": 3,
+          "rounds": 11,
+          "tomatoesThrown": 3,
+          "tomatoesReceived": 0,
+          "eggsThrown": 5,
+          "eggsReceived": 0,
+          "ratingSum": 276,
+          "ratingCount": 4,
+          "starSum": 10,
+          "starCount": 4,
+          "threeStarGames": 3
+        },
+        "eg": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "ind": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "tide": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "chrono": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 5,
+          "damageTaken": 1,
+          "maxHit": 2,
+          "healing": 1,
+          "fullHpKills": 0,
+          "cardsPlayed": 23,
+          "skillsUsed": 2,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 1,
+          "defenses": 2,
+          "rounds": 12,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 80,
+          "ratingCount": 1,
+          "starSum": 2,
+          "starCount": 1,
+          "threeStarGames": 0
+        }
+      },
+      "byHero": {
+        "zhudi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "machao": {
+          "games": 4,
+          "wins": 3,
+          "losses": 1,
+          "draws": 0,
+          "damageDealt": 27,
+          "damageTaken": 11,
+          "maxHit": 13,
+          "healing": 1,
+          "fullHpKills": 0,
+          "cardsPlayed": 25,
+          "skillsUsed": 2,
+          "resourcesGained": 6,
+          "mummiesSummoned": 0,
+          "kills": 3,
+          "defenses": 3,
+          "rounds": 11,
+          "tomatoesThrown": 3,
+          "tomatoesReceived": 0,
+          "eggsThrown": 5,
+          "eggsReceived": 0,
+          "ratingSum": 276,
+          "ratingCount": 4,
+          "starSum": 10,
+          "starCount": 4,
+          "threeStarGames": 3
+        },
+        "wolong": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "anubis": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "ramesses": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "thoth": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "watt": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "akmonte": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "stephenson": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "lanxi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "cangyan": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "jiaoge": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "kelvren": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 5,
+          "damageTaken": 1,
+          "maxHit": 2,
+          "healing": 1,
+          "fullHpKills": 0,
+          "cardsPlayed": 23,
+          "skillsUsed": 2,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 1,
+          "defenses": 2,
+          "rounds": 12,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 80,
+          "ratingCount": 1,
+          "starSum": 2,
+          "starCount": 1,
+          "threeStarGames": 0
+        },
+        "ainuoer": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "linuo": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        }
+      },
+      "createdAt": 1797600971293
+    },
+    {
+      "id": "u_657cae7ca697",
+      "username": "老大的ID",
+      "salt": "5aa3076832c6162b150b2d78",
+      "hash": "a8569febd47aabdea45de8900106684f38df3d644cc9efd08218045a21716702",
+      "tutorialDone": false,
+      "starterCiv": null,
+      "coins": 10,
+      "collection": {
+        "cards": {},
+        "followers": {}
+      },
+      "showcase": {
+        "cards": [],
+        "follower": null
+      },
+      "decks": [
+        {
+          "id": "pre_tide_master",
+          "name": "潮汐套",
+          "civ": "tide",
+          "heroId": "lanxi",
+          "cards": [
+            [
+              "anliu",
+              2
+            ],
+            [
+              "beilinkai",
+              1
+            ],
+            [
+              "chaoxun",
+              2
+            ],
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "dachaohangjiang",
+              1
+            ],
+            [
+              "fanyingzhou",
+              1
+            ],
+            [
+              "haiwulongzhao",
+              1
+            ],
+            [
+              "langji",
+              6
+            ],
+            [
+              "luoxi",
+              2
+            ],
+            [
+              "sanchaji",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "xihe",
+              2
+            ],
+            [
+              "xizhang",
+              5
+            ],
+            [
+              "yongxi",
+              3
+            ],
+            [
+              "yuanwo",
+              1
+            ],
+            [
+              "yuexiluo",
+              1
+            ],
+            [
+              "yuezhichaijing",
+              2
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_cn_mirror",
+          "name": "镜像控制套",
+          "civ": "cn",
+          "heroId": "wolong",
+          "cards": [
+            [
+              "bazhentu",
+              2
+            ],
+            [
+              "beipingjunling",
+              1
+            ],
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "jiguangliannu",
+              1
+            ],
+            [
+              "liaoyuandongfeng",
+              1
+            ],
+            [
+              "muniuliuma",
+              2
+            ],
+            [
+              "muyuan",
+              1
+            ],
+            [
+              "pozhensuo",
+              4
+            ],
+            [
+              "shennongdan",
+              4
+            ],
+            [
+              "sinan",
+              1
+            ],
+            [
+              "taijibu",
+              5
+            ],
+            [
+              "taijinizhuan",
+              3
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "weiweijiuzhao",
+              2
+            ],
+            [
+              "xueshi",
+              2
+            ],
+            [
+              "yinyangdaoxuan",
+              1
+            ],
+            [
+              "yinyangjing",
+              1
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_cn_rush",
+          "name": "快攻爆发套",
+          "civ": "cn",
+          "heroId": "machao",
+          "cards": [
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "jiedongfeng",
+              2
+            ],
+            [
+              "jiguangliannu",
+              2
+            ],
+            [
+              "liaoyuandongfeng",
+              1
+            ],
+            [
+              "muniuliuma",
+              1
+            ],
+            [
+              "muyuan",
+              1
+            ],
+            [
+              "pozhensuo",
+              6
+            ],
+            [
+              "shennongdan",
+              4
+            ],
+            [
+              "sinan",
+              1
+            ],
+            [
+              "taijibu",
+              4
+            ],
+            [
+              "taijinizhuan",
+              2
+            ],
+            [
+              "tieqichongzhen",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "weiweijiuzhao",
+              2
+            ],
+            [
+              "xueshi",
+              1
+            ],
+            [
+              "yinghuoshouxin",
+              1
+            ],
+            [
+              "yinyangdaoxuan",
+              1
+            ],
+            [
+              "yinyangjing",
+              1
+            ]
+          ],
+          "createdAt": 1797613322956,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_eg_ritual",
+          "name": "圣仪续航套",
+          "civ": "eg",
+          "heroId": "ramesses",
+          "cards": [
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "fangfan",
+              5
+            ],
+            [
+              "jingsixianghuo",
+              2
+            ],
+            [
+              "mingji",
+              5
+            ],
+            [
+              "mingjiekaimen",
+              1
+            ],
+            [
+              "minglangquanzhang",
+              1
+            ],
+            [
+              "niebuhujia",
+              1
+            ],
+            [
+              "niluohelanfan",
+              1
+            ],
+            [
+              "shamu",
+              2
+            ],
+            [
+              "tianping",
+              2
+            ],
+            [
+              "wangji",
+              3
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "xunzangyongzhao",
+              2
+            ],
+            [
+              "yongshengdao",
+              4
+            ],
+            [
+              "yongshengshangguan",
+              1
+            ],
+            [
+              "zhushenchenmian",
+              1
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_ind_steam",
+          "name": "蒸汽机械套",
+          "civ": "ind",
+          "heroId": "watt",
+          "cards": [
+            [
+              "bagongtinggong",
+              2
+            ],
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "dawufengsuo",
+              2
+            ],
+            [
+              "dundazuoye",
+              6
+            ],
+            [
+              "fanbudangban",
+              5
+            ],
+            [
+              "gaoyaxiefang",
+              2
+            ],
+            [
+              "gongchangmaoyan",
+              1
+            ],
+            [
+              "guolu",
+              1
+            ],
+            [
+              "jingjijieji",
+              1
+            ],
+            [
+              "jixiejianxiu",
+              2
+            ],
+            [
+              "maizhoubuji",
+              3
+            ],
+            [
+              "meikuangkaicai",
+              2
+            ],
+            [
+              "tielutongche",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "yunmeichexiang",
+              1
+            ],
+            [
+              "zhengqichui",
+              1
+            ],
+            [
+              "zhutiebanjia",
+              1
+            ]
+          ],
+          "createdAt": 1797614938679,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        },
+        {
+          "id": "pre_chrono_time",
+          "name": "时墟套",
+          "civ": "chrono",
+          "heroId": "kelvren",
+          "cards": [
+            [
+              "canpianfenluo",
+              1
+            ],
+            [
+              "chijuan",
+              2
+            ],
+            [
+              "chuniwuqi",
+              2
+            ],
+            [
+              "gukeshi",
+              1
+            ],
+            [
+              "jingshijing",
+              1
+            ],
+            [
+              "kezhui",
+              1
+            ],
+            [
+              "liexiyin",
+              2
+            ],
+            [
+              "shichaoyong",
+              1
+            ],
+            [
+              "shici",
+              5
+            ],
+            [
+              "shifa",
+              1
+            ],
+            [
+              "shixi",
+              4
+            ],
+            [
+              "shiyu",
+              3
+            ],
+            [
+              "shizhi",
+              4
+            ],
+            [
+              "shizhuan",
+              2
+            ],
+            [
+              "wangguning",
+              1
+            ],
+            [
+              "wanwubuqin",
+              2
+            ],
+            [
+              "xuhe",
+              1
+            ],
+            [
+              "xuwendoupeng",
+              1
+            ]
+          ],
+          "createdAt": 1797613322956,
+          "updatedAt": 1797614938679,
+          "preset": true,
+          "needsFix": false
+        }
+      ],
+      "decksRevision": 6,
+      "achievements": {},
+      "cosmetics": {
+        "frame": null,
+        "followerSkin": null
+      },
+      "quickChat": null,
+      "gauntlet": {
+        "runs": 0,
+        "clears": 0,
+        "battles": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "bestStreak": 0,
+        "maxClearedCount": 0,
+        "totalCoins": 0
+      },
+      "stats": {
+        "games": 2,
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "damageDealt": 1,
+        "damageTaken": 13,
+        "maxHit": 1,
+        "healing": 2,
+        "fullHpKills": 0,
+        "cardsPlayed": 10,
+        "skillsUsed": 0,
+        "resourcesGained": 7,
+        "mummiesSummoned": 0,
+        "kills": 0,
+        "defenses": 0,
+        "rounds": 5,
+        "tomatoesThrown": 0,
+        "tomatoesReceived": 0,
+        "eggsThrown": 0,
+        "eggsReceived": 0,
+        "ratingSum": 83,
+        "ratingCount": 2,
+        "starSum": 2,
+        "starCount": 2,
+        "threeStarGames": 0
+      },
+      "history": [
+        {
+          "id": "solo_10fc450053",
+          "at": 1797609987979,
+          "mode": "1v1",
+          "online": false,
+          "result": "loss",
+          "team": "A",
+          "role": null,
+          "heroId": "machao",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 2,
+          "durationMs": 211468,
+          "alive": false,
+          "stats": {
+            "damageDealt": 0,
+            "damageTaken": 3,
+            "maxHit": 0,
+            "healing": 0,
+            "cardsPlayed": 4,
+            "skillsUsed": 0,
+            "resourcesGained": 4,
+            "mummiesSummoned": 0,
+            "kills": 0,
+            "defenses": 0,
+            "tomatoesThrown": 0,
+            "tomatoesReceived": 0,
+            "eggsThrown": 0,
+            "eggsReceived": 0
+          },
+          "rating": 39,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "拉·摩斯",
+              "heroId": "ramesses",
+              "civ": "eg",
+              "isAI": true
+            }
+          ],
+          "stars": 1,
+          "starDetail": {
+            "stars": 1,
+            "won": false,
+            "draw": false,
+            "alive": false,
+            "highHp": false,
+            "fast": true,
+            "noDamage": false,
+            "perfCount": 1,
+            "third": false,
+            "rounds": 2,
+            "labels": [
+              "落败",
+              "阵亡",
+              "体力不足",
+              "速战",
+              "有承伤"
+            ]
+          },
+          "achievementsUnlocked": [],
+          "coinsEarned": 5
+        },
+        {
+          "id": "solo_929921f2cb",
+          "at": 1797609670553,
+          "mode": "1v1",
+          "online": false,
+          "result": "loss",
+          "team": "A",
+          "role": null,
+          "heroId": "zhudi",
+          "civ": "cn",
+          "deckId": null,
+          "deckName": null,
+          "rounds": 3,
+          "durationMs": 431802,
+          "alive": false,
+          "stats": {
+            "damageDealt": 1,
+            "damageTaken": 10,
+            "maxHit": 1,
+            "healing": 2,
+            "cardsPlayed": 6,
+            "skillsUsed": 0,
+            "resourcesGained": 3,
+            "mummiesSummoned": 0,
+            "kills": 0,
+            "defenses": 0,
+            "tomatoesThrown": 0,
+            "tomatoesReceived": 0,
+            "eggsThrown": 0,
+            "eggsReceived": 0
+          },
+          "rating": 44,
+          "allies": [],
+          "enemies": [
+            {
+              "userId": null,
+              "name": "墨翟",
+              "heroId": "machao",
+              "civ": "cn",
+              "isAI": true
+            }
+          ],
+          "stars": 1,
+          "starDetail": {
+            "stars": 1,
+            "won": false,
+            "draw": false,
+            "alive": false,
+            "highHp": false,
+            "fast": true,
+            "noDamage": false,
+            "perfCount": 1,
+            "third": false,
+            "rounds": 3,
+            "labels": [
+              "落败",
+              "阵亡",
+              "体力不足",
+              "速战",
+              "有承伤"
+            ]
+          },
+          "achievementsUnlocked": [],
+          "coinsEarned": 5
+        }
+      ],
+      "byCiv": {
+        "cn": {
+          "games": 2,
+          "wins": 0,
+          "losses": 2,
+          "draws": 0,
+          "damageDealt": 1,
+          "damageTaken": 13,
+          "maxHit": 1,
+          "healing": 2,
+          "fullHpKills": 0,
+          "cardsPlayed": 10,
+          "skillsUsed": 0,
+          "resourcesGained": 7,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 5,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 83,
+          "ratingCount": 2,
+          "starSum": 2,
+          "starCount": 2,
+          "threeStarGames": 0
+        },
+        "eg": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "ind": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "tide": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "chrono": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        }
+      },
+      "byHero": {
+        "zhudi": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "damageDealt": 1,
+          "damageTaken": 10,
+          "maxHit": 1,
+          "healing": 2,
+          "fullHpKills": 0,
+          "cardsPlayed": 6,
+          "skillsUsed": 0,
+          "resourcesGained": 3,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 3,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 44,
+          "ratingCount": 1,
+          "starSum": 1,
+          "starCount": 1,
+          "threeStarGames": 0
+        },
+        "machao": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 3,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 4,
+          "skillsUsed": 0,
+          "resourcesGained": 4,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 2,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 39,
+          "ratingCount": 1,
+          "starSum": 1,
+          "starCount": 1,
+          "threeStarGames": 0
+        },
+        "wolong": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "anubis": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "ramesses": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "thoth": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "watt": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "akmonte": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "stephenson": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "lanxi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "cangyan": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "jiaoge": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "kelvren": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "ainuoer": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        },
+        "linuo": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "damageDealt": 0,
+          "damageTaken": 0,
+          "maxHit": 0,
+          "healing": 0,
+          "fullHpKills": 0,
+          "cardsPlayed": 0,
+          "skillsUsed": 0,
+          "resourcesGained": 0,
+          "mummiesSummoned": 0,
+          "kills": 0,
+          "defenses": 0,
+          "rounds": 0,
+          "tomatoesThrown": 0,
+          "tomatoesReceived": 0,
+          "eggsThrown": 0,
+          "eggsReceived": 0,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "starSum": 0,
+          "starCount": 0,
+          "threeStarGames": 0
+        }
+      },
+      "createdAt": 1797608948352
+    }
+  ]
+}

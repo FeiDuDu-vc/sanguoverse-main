@@ -1,0 +1,86 @@
+[
+  {
+    "id": "maizhoubuji",
+    "source": "2c/2ccc8466b0d72ecff959db3af23046010cb63fe8f2a656d08a949dd2a3d64f7e",
+    "sourceSize": [
+      976,
+      698
+    ],
+    "desc": "工人在锅炉房端着一碗热麦粥",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 148629
+  },
+  {
+    "id": "dawufengsuo",
+    "source": "6f/6fc09f0e5bd4d77412bc9b2f605192941a58a4189919f8d267c1a3bb89a982f3",
+    "sourceSize": [
+      970,
+      698
+    ],
+    "desc": "夜雾中的工厂铁轨与三个人影、蒸汽机车",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 94172
+  },
+  {
+    "id": "guidaotujin",
+    "source": "54/5483615543d4d04cba0198d3b36df9da64f985f580ddeea05dc35495f11a74f5",
+    "sourceSize": [
+      1152,
+      864
+    ],
+    "desc": "雪中工业城街道、铁轨与远去的背影",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 166199
+  },
+  {
+    "id": "zhengqichui",
+    "source": "d7/d72d4965836de50a2c9db18478b8d34a7688e576c5000f0a191d6951cbfaa9dc",
+    "sourceSize": [
+      968,
+      704
+    ],
+    "desc": "厂房中的大型蒸汽锻锤与工人",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 147851
+  },
+  {
+    "id": "zhutiebanjia",
+    "source": "a8/a8efcd1763b9294364c061efe777ee6f3e0f68fee60b10cc5a7fb534bf9c32c6",
+    "sourceSize": [
+      970,
+      692
+    ],
+    "desc": "穿铸铁路甲、胸前挂表的工人",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 109891
+  },
+  {
+    "id": "liushuizuoye",
+    "source": "24/2404f64238de0a2166e9038f2e5df804ba5678b9a6549f392afaf21bc40b3f3b",
+    "sourceSize": [
+      968,
+      698
+    ],
+    "desc": "工厂流水台两侧四名工人协同分拣作业",
+    "out": [
+      720,
+      550
+    ],
+    "cardFaceBytes": 125005
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Audacity 音频 MCP",
+    "description": "连接本机 Audacity 3.7.9 的 mod-script-pipe，工具按需加载为 mcp__audacity__*。",
+    "detail": "docs/DETAIL.md"
+  }
+}

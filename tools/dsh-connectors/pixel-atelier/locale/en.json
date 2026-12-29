@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pixel Atelier workbench",
+    "description": "The official DSH panel from jinxingtaire/pixel-atelier: opens its local 8898 pixel-character animation workbench in a sidebar/main iframe.",
+    "detail": "docs/DETAIL.md"
+  }
+}

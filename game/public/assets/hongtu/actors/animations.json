@@ -1,0 +1,505 @@
+{
+ "version": "1.45.0",
+ "frameHeight": 420,
+ "actors": [
+  {
+   "id": "ancient_swordsman",
+   "name": "古代战士",
+   "title": "剑术动作精灵 · 原画",
+   "source": "古代战士剑术动作精灵图-1.png",
+   "frameWidth": 371,
+   "frameHeight": 420,
+   "anchorX": 215,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/idle_00.png",
+       "file": "idle_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/idle_01.png",
+       "file": "idle_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/idle_02.png",
+       "file": "idle_02.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_05.png",
+       "file": "attack_05.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_06.png",
+       "file": "attack_06.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_07.png",
+       "file": "attack_07.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_08.png",
+       "file": "attack_08.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_09.png",
+       "file": "attack_09.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_10.png",
+       "file": "attack_10.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_11.png",
+       "file": "attack_11.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_12.png",
+       "file": "attack_12.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_13.png",
+       "file": "attack_13.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_14.png",
+       "file": "attack_14.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_15.png",
+       "file": "attack_15.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_16.png",
+       "file": "attack_16.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_17.png",
+       "file": "attack_17.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_18.png",
+       "file": "attack_18.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_19.png",
+       "file": "attack_19.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_swordsman/attack_20.png",
+       "file": "attack_20.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  {
+   "id": "ancient_general",
+   "name": "古代战将",
+   "title": "剑术动画精灵 · 原画",
+   "source": "古代战将剑术动画精灵表-2.png",
+   "frameWidth": 429,
+   "frameHeight": 420,
+   "anchorX": 110,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/ancient_general/idle_00.png",
+       "file": "idle_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/idle_01.png",
+       "file": "idle_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/idle_02.png",
+       "file": "idle_02.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_05.png",
+       "file": "attack_05.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_06.png",
+       "file": "attack_06.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_07.png",
+       "file": "attack_07.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_08.png",
+       "file": "attack_08.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_09.png",
+       "file": "attack_09.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_10.png",
+       "file": "attack_10.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/ancient_general/attack_11.png",
+       "file": "attack_11.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  {
+   "id": "strategist",
+   "name": "古风谋士",
+   "title": "羽扇施法 · 原画",
+   "source": "古风谋士羽扇动画精灵图表.png",
+   "frameWidth": 363,
+   "frameHeight": 420,
+   "anchorX": 179,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/strategist/idle_00.png",
+       "file": "idle_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/idle_01.png",
+       "file": "idle_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/idle_02.png",
+       "file": "idle_02.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_05.png",
+       "file": "attack_05.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_06.png",
+       "file": "attack_06.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_07.png",
+       "file": "attack_07.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_08.png",
+       "file": "attack_08.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_09.png",
+       "file": "attack_09.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_10.png",
+       "file": "attack_10.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/strategist/attack_11.png",
+       "file": "attack_11.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  {
+   "id": "armored_spearman",
+   "name": "古风铠甲战士",
+   "title": "长兵招式 · 原画",
+   "source": "古风铠甲战士武器动画图集.png",
+   "frameWidth": 593,
+   "frameHeight": 420,
+   "anchorX": 417,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/idle_00.png",
+       "file": "idle_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/idle_01.png",
+       "file": "idle_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/idle_02.png",
+       "file": "idle_02.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_05.png",
+       "file": "attack_05.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_06.png",
+       "file": "attack_06.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_07.png",
+       "file": "attack_07.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_08.png",
+       "file": "attack_08.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_09.png",
+       "file": "attack_09.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_10.png",
+       "file": "attack_10.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/armored_spearman/attack_11.png",
+       "file": "attack_11.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  {
+   "id": "lantern_guard",
+   "name": "维多利亚灯笼守卫",
+   "title": "灯笼战技 · 原画",
+   "source": "维多利亚灯笼守卫动作图集.png",
+   "frameWidth": 479,
+   "frameHeight": 420,
+   "anchorX": 261,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/idle_00.png",
+       "file": "idle_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/idle_01.png",
+       "file": "idle_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/idle_02.png",
+       "file": "idle_02.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_05.png",
+       "file": "attack_05.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_06.png",
+       "file": "attack_06.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_07.png",
+       "file": "attack_07.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_08.png",
+       "file": "attack_08.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_09.png",
+       "file": "attack_09.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/lantern_guard/attack_10.png",
+       "file": "attack_10.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  {
+   "id": "anubis",
+   "name": "阿努比斯神灵",
+   "title": "冥河神灵 · 原画",
+   "source": "阿努比斯神灵战斗动画图集.png",
+   "frameWidth": 432,
+   "frameHeight": 420,
+   "anchorX": 157,
+   "clips": {
+    "idle": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/anubis/idle_00.png",
+       "file": "idle_00.png"
+      }
+     ],
+     "fps": 2.6,
+     "loop": true,
+     "bobPx": 2.5
+    },
+    "attack": {
+     "frames": [
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_00.png",
+       "file": "attack_00.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_01.png",
+       "file": "attack_01.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_02.png",
+       "file": "attack_02.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_03.png",
+       "file": "attack_03.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_04.png",
+       "file": "attack_04.png"
+      },
+      {
+       "src": "/assets/hongtu/actors/anubis/attack_05.png",
+       "file": "attack_05.png"
+      }
+     ],
+     "fps": 13,
+     "loop": false
+    }
+   }
+  }
+ ]
+}

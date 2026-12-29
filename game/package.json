@@ -1,0 +1,14 @@
+{
+  "name": "chrono-sanguosha-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "跨时空三国杀 · 文明对决 — 本地/局域网联机网页卡牌对战游戏（零依赖 Node.js 服务器）",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/engine.test.js && node test/world.test.js && node test/tide-battle.test.js && node test/tide-courts.test.js && node test/tide-inventory.test.js && node test/tide-integration.test.js && node test/ai-expert.test.js && node test/bugfix-159.test.js && node test/cleanse-160.test.js && node test/update-161.test.js && node test/update-162.test.js && node test/update-163.test.js && node test/update-166.test.js && node test/update-167.test.js && node test/update-168.test.js && node test/update-169.test.js && node test/update-170.test.js && node test/update-171.test.js && node test/update-172.test.js && node test/update-173.test.js && node test/update-174.test.js && node test/update-175.test.js && node test/update-176.test.js && node test/update-177.test.js && node test/update-178.test.js && node test/update-179.test.js && node test/update-180.test.js && node test/update-181.test.js && node test/update-182.test.js && node test/update-183.test.js && node test/update-184.test.js && node test/update-185.test.js && node test/update-186.test.js && node test/update-187.test.js && node test/update-188.test.js && node test/update-189.test.js && node test/update-190.test.js && node test/update-191.test.js && node test/update-192.test.js && node test/update-193.test.js && node test/update-194.test.js",
+    "balance": "node test/balance.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

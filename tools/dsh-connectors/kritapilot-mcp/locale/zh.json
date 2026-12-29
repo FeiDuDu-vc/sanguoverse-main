@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Krita 画布 MCP · KritaPilot",
+    "description": "连接本机 Krita 5.3.5 和 KritaPilot 1.0.20 画布插件，工具按需加载为 mcp__krita__*。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,21 @@
+- insert:
+    - id: mcp-server-gamref
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: gamref
+        transport: streamable-http
+        url: https://gamref.com/api/mcp
+        oauth:
+          credentialKey: mcp-client/gamref
+          scope: mcp
+          authorizationTimeoutMs: 600000
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000
+        toolLoading: on-demand
+        reconnect:
+          enabled: true
+          initialDelayMs: 1000
+          maxDelayMs: 30000
+          maxAttempts: 5
+    - id: gamref-oauth-helper
+      name: '@local/dsh-gamref-mcp'

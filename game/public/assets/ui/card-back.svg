@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 740">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#273d6b"/><stop offset=".5" stop-color="#111a33"/><stop offset="1" stop-color="#060a13"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9e7b4"/><stop offset=".35" stop-color="#c79848"/><stop offset=".7" stop-color="#8e5f24"/><stop offset="1" stop-color="#e2b769"/></linearGradient>
+    <pattern id="pat" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M27 2 L52 27 L27 52 L2 27Z" fill="none" stroke="#d6ad62" stroke-width="1.2" opacity=".2"/><circle cx="27" cy="27" r="4" fill="none" stroke="#d6ad62" stroke-width="1" opacity=".24"/></pattern>
+  </defs>
+  <rect width="500" height="740" rx="42" fill="url(#bg)"/>
+  <rect x="15" y="15" width="470" height="710" rx="34" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <rect x="26" y="26" width="448" height="688" rx="26" fill="none" stroke="#d8b16c" stroke-width="1.5" opacity=".55"/>
+  <rect x="46" y="46" width="408" height="648" rx="18" fill="url(#pat)" stroke="#c9a35d" stroke-width="1.5" opacity=".95"/>
+  <!-- corners -->
+  <g fill="none" stroke="url(#gold)" stroke-width="4" opacity=".9">
+    <path d="M50 110 Q50 54 106 54 M450 110 Q450 54 394 54 M50 630 Q50 686 106 686 M450 630 Q450 686 394 686"/>
+  </g>
+  <!-- center emblem -->
+  <g transform="translate(250 370)">
+    <circle r="138" fill="#0a1121" stroke="url(#gold)" stroke-width="4"/>
+    <circle r="123" fill="none" stroke="#d8b06a" stroke-width="1.5" stroke-dasharray="3 9"/>
+    <g>
+      <path d="M0 -100 A100 100 0 0 1 0 100 A50 50 0 0 1 0 0 A50 50 0 0 0 0 -100Z" fill="#f0e3c2"/>
+      <circle cx="0" cy="-50" r="16" fill="#0c1426"/>
+      <circle cx="0" cy="50" r="16" fill="#f0e3c2"/>
+      <circle cx="0" cy="-50" r="5" fill="#e7c27a"/>
+      <circle cx="0" cy="50" r="5" fill="#0c1426"/>
+      <circle r="100" fill="none" stroke="#e2bd78" stroke-width="3"/>
+    </g>
+    <g stroke="#e7c27a" fill="none" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M-150 0 H-120 M120 0 H150 M0 -150 V-122 M0 122 V150"/>
+    </g>
+  </g>
+  <text x="250" y="126" text-anchor="middle" font-family="STKaiti,KaiTi,serif" font-size="44" fill="#e8c988" letter-spacing="12" opacity=".92">跨時空</text>
+  <text x="250" y="646" text-anchor="middle" font-family="STKaiti,KaiTi,serif" font-size="32" fill="#d8b06a" letter-spacing="8" opacity=".75">文明對決</text>
+</svg>

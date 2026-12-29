@@ -1,0 +1,27 @@
+[
+  {
+    "note": "new card",
+    "name": "玄枢阵盘",
+    "file": "xuanzu.png",
+    "cardId": "xuanzu",
+    "slot": 1
+  },
+  {
+    "name": "蒸汽弩炮",
+    "file": "ballista.png",
+    "cardId": "ballista",
+    "slot": 2
+  },
+  {
+    "name": "铁甲推车",
+    "file": "ironcart.png",
+    "cardId": "ironcart",
+    "slot": 3
+  },
+  {
+    "name": "自动纺纱机",
+    "file": "spinner.png",
+    "cardId": "spinner",
+    "slot": 4
+  }
+]
