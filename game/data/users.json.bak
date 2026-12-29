@@ -18944,7 +18944,8 @@
         "no_damage_win": 1797916188419,
         "fast_win": 1797916188419,
         "lord_win": 1798013847679,
-        "rebel_win": 1798095205174
+        "rebel_win": 1798095205174,
+        "spire_clear": 1798517092075
       },
       "cosmetics": {
         "frame": "starlight",
@@ -18962,8 +18963,26 @@
         "maxClearedCount": 0,
         "totalCoins": 0
       },
-      "spireClears": 0,
-      "spireRuns": {},
+      "spireClears": 1,
+      "spireRuns": {
+        "run_my123fpl_8l5z0": {
+          "runId": "run_my123fpl_8l5z0",
+          "result": "win",
+          "floor": 7,
+          "coins": 0,
+          "at": 1798517092075,
+          "firstClear": true,
+          "spireClears": 1,
+          "heroId": "ainuoer",
+          "heroName": "艾诺尔",
+          "runName": "无名之旅",
+          "durationMs": 430894935,
+          "turns": 171,
+          "battles": 32,
+          "kills": 93,
+          "cardsPlayed": 1264
+        }
+      },
       "stats": {
         "games": 33,
         "wins": 10,
