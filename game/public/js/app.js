@@ -3574,22 +3574,48 @@ function hvBuildingSvg(civ) {
     </g>
     <g fill="${a}" opacity=".66"><circle cx="85" cy="112" r="2"/><circle cx="238" cy="127" r="1.6"/><circle cx="105" cy="58" r="1.5"/><circle cx="226" cy="43" r="1.4"/></g>
   </svg>`;
-  return `<svg class="hv-building-art hv-bld-chrono" viewBox="0 0 320 190" aria-hidden="true">
-    <g class="hv-chrono-orbit" fill="none" stroke="${a}" opacity=".38" stroke-dasharray="3 9"><circle cx="160" cy="92" r="81"/><circle cx="160" cy="92" r="68" stroke="${a2}"/></g>
-    <path d="M0 169 Q54 150 104 163 T213 157 T320 163 V190 H0Z" fill="${deep}"/>
-    <g stroke="${a}" stroke-width="2.2" stroke-linejoin="round">
-      <path d="M97 171 L108 118 H212 L223 171Z" fill="${main}"/>
-      <path d="M113 120 L160 52 L207 120Z" fill="${deep}"/>
-      <rect x="145" y="72" width="30" height="99" rx="3" fill="${main}"/>
-      <circle cx="160" cy="87" r="40" fill="${deep}" stroke="${a}"/>
-      <circle cx="160" cy="87" r="32" fill="none" stroke="${a2}" opacity=".6" stroke-dasharray="2 5"/>
-      <path class="hv-chrono-hand" d="M160 87 V65 M160 87 L177 97" fill="none" stroke="${a2}" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="160" cy="87" r="4" fill="${a2}"/>
-      <path d="M160 38 L169 54 H151Z" fill="${a}"/>
-      <rect x="158" y="128" width="4" height="43" fill="${a}" opacity=".7"/>
-      <circle cx="160" cy="135" r="6" fill="none" stroke="${a2}"/><circle cx="160" cy="157" r="4" fill="${a2}"/>
+  return `<svg class="hv-building-art hv-bld-chrono" viewBox="0 0 420 300" aria-hidden="true">
+    <defs>
+      <linearGradient id="hvChronoStone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${a2}"/><stop offset=".28" stop-color="${main}"/><stop offset="1" stop-color="${deep}"/></linearGradient>
+      <radialGradient id="hvChronoGlass"><stop stop-color="#d9c6ff" stop-opacity=".26"/><stop offset=".72" stop-color="#9c8bd8" stop-opacity=".08"/><stop offset="1" stop-color="#111426" stop-opacity=".82"/></radialGradient>
+      <filter id="hvChronoGlow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <ellipse cx="210" cy="272" rx="166" ry="15" fill="#03050a" opacity=".8"/>
+    <path d="M42 258 L70 235 H350 L378 258 L365 277 H55Z" fill="${deep}" stroke="${a}" stroke-width="3"/>
+    <path d="M61 244 H359 L346 258 H74Z" fill="url(#hvChronoStone)" stroke="${a2}" stroke-width="1.5"/>
+    <path d="M82 232 L101 218 H319 L338 232 L327 245 H93Z" fill="${main}" stroke="${a}" stroke-width="2.5"/>
+    <path d="M102 218 V194 H318 V218" fill="${deep}" stroke="${a}" stroke-width="2"/>
+    <path d="M119 218 V174 H145 V218 M275 218 V174 H301 V218" fill="url(#hvChronoStone)" stroke="${a}" stroke-width="2"/>
+    <path d="M126 183 V212 M138 183 V212 M282 183 V212 M294 183 V212" stroke="${a2}" stroke-width="2" opacity=".75"/>
+    <path d="M145 218 V160 H275 V218" fill="${deep}" stroke="${a}" stroke-width="3"/>
+    <path d="M155 216 V176 Q210 142 265 176 V216" fill="#111629" stroke="${a2}" stroke-width="2"/>
+    <path d="M165 216 V184 Q210 157 255 184 V216" fill="url(#hvChronoGlass)" stroke="${a}" stroke-width="1.5"/>
+    <g class="hv-chrono-gear" transform="translate(210 201)" fill="none" stroke="${a2}" stroke-width="3">
+      <circle r="17" stroke-dasharray="5 3"/><circle r="7"/><path d="M0 -23 V-16 M0 16 V23 M-23 0 H-16 M16 0 H23 M-16 -16 L-11 -11 M16 16 L11 11 M16 -16 L11 -11 M-16 16 L-11 11"/>
     </g>
-    <g class="hv-chrono-spark" fill="${a2}" opacity=".8"><circle class="hv-sp1" cx="69" cy="75" r="2"/><circle class="hv-sp2" cx="250" cy="83" r="1.8"/><circle class="hv-sp3" cx="92" cy="52" r="1.3"/><circle class="hv-sp4" cx="228" cy="49" r="1.4"/><circle class="hv-sp5" cx="271" cy="121" r="1.6"/><path d="M34 121 l7 -4 l7 4 l-7 4Z"/><path d="M270 34 l7 -4 l7 4 l-7 4Z"/></g>
+    <path d="M148 164 L210 117 L272 164" fill="url(#hvChronoStone)" stroke="${a}" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M166 151 L210 126 L254 151" fill="none" stroke="${a2}" stroke-width="2" opacity=".75"/>
+    <path d="M178 147 L210 93 L242 147Z" fill="${deep}" stroke="${a}" stroke-width="2.5"/>
+    <path d="M192 133 L210 103 L228 133Z" fill="${main}" stroke="${a2}" stroke-width="1.5"/>
+    <path d="M199 111 L210 84 L221 111Z" fill="${a2}" stroke="${a}" stroke-width="1.5"/>
+    <path d="M204 84 L210 65 L216 84Z" fill="${a}" />
+    <g class="hv-chrono-orbit" fill="none" stroke="${a}" opacity=".72">
+      <circle cx="210" cy="86" r="75" stroke-dasharray="3 8"/>
+      <circle cx="210" cy="86" r="88" stroke-dasharray="1 10" stroke-width="2"/>
+    </g>
+    <g transform="translate(210 86)" filter="url(#hvChronoGlow)">
+      <circle r="66" fill="#0a1020" stroke="${a2}" stroke-width="5"/>
+      <circle r="58" fill="url(#hvChronoGlass)" stroke="${a}" stroke-width="2"/>
+      <circle r="49" fill="none" stroke="${a2}" stroke-width="2" stroke-dasharray="2 4"/>
+      <circle r="42" fill="none" stroke="${a}" stroke-width="1" opacity=".5"/>
+      <g stroke="${a2}" stroke-width="2.5" stroke-linecap="round"><path d="M0 -54 V-47 M0 47 V54 M-54 0 H-47 M47 0 H54 M-38 -38 L-33 -33 M38 38 L33 33 M38 -38 L33 -33 M-38 38 L-33 33"/></g>
+      <g fill="${a2}" font-size="8" text-anchor="middle" font-family="serif"><text x="0" y="-31">Ⅻ</text><text x="31" y="3">Ⅲ</text><text x="0" y="38">Ⅵ</text><text x="-31" y="3">Ⅸ</text></g>
+      <path class="hv-chrono-hand" d="M0 0 V-31 M0 0 L25 15" fill="none" stroke="#f4d79a" stroke-width="4" stroke-linecap="round"/>
+      <circle r="6" fill="${a2}" stroke="${a}" stroke-width="2"/>
+    </g>
+    <g class="hv-chrono-pendulum" transform="translate(210 161)"><path d="M0 0 V57" stroke="${a2}" stroke-width="3"/><circle cy="61" r="11" fill="url(#hvChronoStone)" stroke="${a2}" stroke-width="3"/><path d="M-5 61 H5 M0 56 V66" stroke="${a}" stroke-width="1.5"/></g>
+    <g fill="${a2}" opacity=".9"><circle cx="91" cy="170" r="3"/><circle cx="329" cy="170" r="3"/><path d="M83 154 l7 -12 l7 12Z M323 154 l7 -12 l7 12Z"/></g>
+    <path d="M91 178 H112 M308 178 H329 M108 230 H312" stroke="${a2}" stroke-width="1.5" opacity=".6"/>
   </svg>`;
 }
 function hvFactionHtml(id, i, selected) {
@@ -3635,10 +3661,6 @@ function hvShowcaseLayer(id, current) {
     </div>
     <span class="hv-show-vignette" aria-hidden="true"></span>
     <span class="hv-show-rimlight" aria-hidden="true"></span>
-    <span class="hv-show-bottom">
-      <span class="hv-show-title"><span class="hv-show-emblem">${esc(m.emblem)}</span><span class="hv-show-txt"><small>SELECTED REALM · 当前主城</small><b>${esc(m.name)}</b><em>${esc(m.tagline)}</em></span></span>
-      <span class="hv-show-cast">${heroes.map(h => `<span class="hv-show-hero"><img src="${esc(h.avatar)}" alt="${esc(h.name)}" title="${esc(h.name)}"><small>${esc(h.name)}</small></span>`).join('')}</span>
-    </span>
     <span class="hv-show-runes" aria-hidden="true">${symbols.map(s => `<i>${s}</i>`).join('')}</span>
   </div>`;
 }
