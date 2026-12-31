@@ -4286,3 +4286,30 @@ button.spire-star-count:hover,button.spire-star-count:focus-visible{border-color
 @media(prefers-reduced-motion:reduce){
   .hv-architecture-wheel *, .hv-architecture-wheel *::before,.hv-architecture-wheel *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* 1.95.0 · 阵营入口强制恢复；中央主城只展示建筑，不叠加名称与英雄列。 */
+@media (min-width:981px){
+  .hv-wheel.hv-architecture-wheel{overflow:visible;isolation:isolate}
+  .hv-architecture-wheel .hv-faction{
+    display:block!important;visibility:visible!important;opacity:1!important;
+    position:absolute!important;left:50%!important;top:50%!important;
+    width:clamp(154px,13vw,184px)!important;height:clamp(126px,12.5vh,148px)!important;
+    min-height:0!important;z-index:12!important;filter:none!important;
+  }
+  .hv-architecture-wheel .hv-faction[data-civ="cn"]{transform:translate(-50%,-50%) translateY(calc(var(--hv-radius)*-1))!important}
+  .hv-architecture-wheel .hv-faction[data-civ="eg"]{transform:translate(-50%,-50%) translateX(var(--hv-radius))!important}
+  .hv-architecture-wheel .hv-faction[data-civ="ind"]{transform:translate(-50%,-50%) translateY(var(--hv-radius))!important}
+  .hv-architecture-wheel .hv-faction[data-civ="tide"]{transform:translate(-50%,-50%) translateX(calc(var(--hv-radius)*-1))!important}
+  .hv-architecture-wheel .hv-faction-inner{display:block!important;visibility:visible!important;opacity:1!important}
+}
+.hv-architecture-wheel .hv-showcase-layer .hv-show-bottom{display:none!important}
+.hv-architecture-wheel .hv-show-cast{display:none!important}
+.hv-chrono-gear{transform-box:fill-box;transform-origin:center;animation:hvChronoGearSpin 18s linear infinite}
+@keyframes hvChronoGearSpin{to{transform:rotate(360deg)}}
+.hv-chrono-pendulum{transform-box:fill-box;transform-origin:50% 0;animation:hvChronoPendulum 2.4s ease-in-out infinite alternate}
+@keyframes hvChronoPendulum{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}
+.hv-chrono-hand{transform-box:fill-box;transform-origin:0 0;animation:hvChronoClock 18s linear infinite}
+@keyframes hvChronoClock{to{transform:rotate(360deg)}}
+@media(max-width:980px){
+  .hv-architecture-wheel .hv-faction{visibility:visible!important;opacity:1!important}
+}
