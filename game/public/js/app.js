@@ -3379,7 +3379,7 @@ function modalHomeSettingsHtml() {
     <div class="card-kicker">SANGUOVERSE · SETTINGS</div>
     <h2>设置</h2>
     <div class="hv-settings-row"><div><b>音效</b><small>${S.sound ? '音效已开启，点击按钮可关闭。' : '音效已关闭，点击按钮可开启。'}</small></div><button type="button" class="btn btn-sm ${S.sound ? 'btn-gold' : ''}" data-act="toggle-sound">${S.sound ? '🔊 已开启' : '🔇 已关闭'}</button></div>
-    <div class="hv-settings-row"><div><b>六族轮盘</b><small>每次进入首页时随机布置六个阵营区域；重新洗牌会立即换一批位置。</small></div><button type="button" class="btn btn-sm" data-act="home-reshuffle">重新洗牌</button></div>
+    <div class="hv-settings-row"><div><b>五族轮盘</b><small>每次进入首页时随机布置六个阵营区域；重新洗牌会立即换一批位置。</small></div><button type="button" class="btn btn-sm" data-act="home-reshuffle">重新洗牌</button></div>
     <div class="hv-settings-row"><div><b>账号</b><small>${esc(u.username || '时空旅者')} · ${u.guest ? '游客' : '已注册'} · 🪙 ${Number(u.coins) || 0}</small></div><button type="button" class="btn btn-sm" data-act="nav" data-view="profile">个人中心</button></div>
     <div class="hv-settings-row"><div><b>规则与帮助</b><small>查看玩法规则、操作说明与新手教程。</small></div><div class="flex gap8 wrap"><button type="button" class="btn btn-sm" data-act="nav" data-view="rules">玩法规则</button><button type="button" class="btn btn-sm" data-act="open-tutorial">新手教程</button></div></div>
     ${hasLayoutSwitch ? '<div class="hv-settings-row"><div><b>显示布局</b><small>在手机版与电脑 / 平板布局之间切换。</small></div><button type="button" class="btn btn-sm" data-act="layout-toggle">切换布局</button></div>' : ''}
@@ -3448,16 +3448,13 @@ function hvRgba(hex, a) {
   return `rgba(${Number.isFinite(r) ? r : 231},${Number.isFinite(g) ? g : 192},${Number.isFinite(b) ? b : 122},${a})`;
 }
 function hvWheelState() {
-  const order = (C.civOrder && C.civOrder.length ? C.civOrder : Object.keys(C.civs || {})).filter(id => C.civs && C.civs[id]);
+  // The homepage presents the first five realms only; the sixth realm remains untouched in game data.
+  const homeOrder = ['cn', 'eg', 'ind', 'tide', 'chrono'];
+  const order = homeOrder.filter(id => C.civs && C.civs[id]);
   const owner = (S.user && S.user.id) || 'anon';
   const orderKey = order.join(',');
   if (!S.homeWheel || S.homeWheel.owner !== owner || S.homeWheel.orderKey !== orderKey) {
-    const shuffled = order.slice();
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-    }
-    S.homeWheel = { owner, orderKey, order: shuffled };
+    S.homeWheel = { owner, orderKey, order };
     S.homeSelectedCiv = null;
     S.homeDialAngle = '0deg';
     S.homeStage = 'root';
@@ -3666,19 +3663,19 @@ function hvAccountHtml(u) {
 function hvWheelHtml(wheel) {
   const selected = S.homeSelectedCiv && wheel.order.includes(S.homeSelectedCiv) ? S.homeSelectedCiv : null;
   const current = selected || wheel.order[0];
-  return `<section class="hv-stage-wrap" aria-label="六族轮盘">
+  return `<section class="hv-stage-wrap" aria-label="五族轮盘">
     <div class="hv-wheel ${selected ? 'has-selection' : ''}" style="--hv-dial-turn:${selected ? (S.homeDialAngle || '0deg') : '0deg'};--hv-step:${(360 / wheel.order.length).toFixed(6)}deg">
       ${hvRuneRingHtml()}
       ${hvWorldHtml(wheel, current)}
       <div class="hv-showcase">${wheel.order.map(id => hvShowcaseLayer(id, current === id)).join('')}</div>
-      ${wheel.order.map((id, i) => hvFactionHtml(id, i, selected === id)).join('')}
+      ${wheel.order.map((id, i) => hvFactionHtml(id, (i - Math.max(0, wheel.order.indexOf(selected)) + wheel.order.length) % wheel.order.length, selected === id)).join('')}
     </div>
-    <div class="hv-wheel-hint">${selected ? `✦ 已锁定 ${esc(hvCivMeta(selected).name)} · 点击其他符文可切换 · 按「开始」进入征途` : '悬停预览 · 点击圆环符文选择文明 · 转盘会缓慢自转'}</div>
+    <div class="hv-wheel-hint">${selected ? `✦ 已锁定 ${esc(hvCivMeta(selected).name)} · 点击其他符文可切换 · 按「开始」进入征途` : '悬停预览 · 点击阵营符文切换中央主城 · 其余阵营顺时针轮转'}</div>
   </section>`;
 }function hvMapHtml(firstGuide = !(S.user && S.user.tutorialDone)) {
   return `<main class="hv-map-stage ${firstGuide ? 'is-first-guide' : ''}">
-    ${firstGuide ? '<div class="hv-guide-callout" role="note"><span class="hv-guide-arrow" aria-hidden="true">↗</span><span><b>第一次来到六族征途</b><small>其他选项暂未解锁 · 请先点右上角「新手教程」</small></span></div>' : ''}
-    <div class="hv-map-topline"><button type="button" class="hv-map-back" data-act="home-map-back">← 返回六族轮盘</button><span>战略卷轴 · 选择出征方式</span><button type="button" class="hv-map-back hv-map-tutorial" data-act="open-tutorial">✦ 新手教程</button></div>
+    ${firstGuide ? '<div class="hv-guide-callout" role="note"><span class="hv-guide-arrow" aria-hidden="true">↗</span><span><b>第一次来到五族征途</b><small>其他选项暂未解锁 · 请先点右上角「新手教程」</small></span></div>' : ''}
+    <div class="hv-map-topline"><button type="button" class="hv-map-back" data-act="home-map-back">← 返回五族轮盘</button><span>战略卷轴 · 选择出征方式</span><button type="button" class="hv-map-back hv-map-tutorial" data-act="open-tutorial">✦ 新手教程</button></div>
     <div class="hv-scroll">
       <div class="hv-rod hv-rod-top"><i></i><i></i></div>
       <div class="hv-parchment">
@@ -3692,7 +3689,7 @@ function hvWheelHtml(wheel) {
           <g fill="rgba(255,235,174,.28)"><path d="M415 230 l4 -11 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4Z"/><path d="M903 170 l4 -11 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4Z"/></g>
         </svg>
         <div class="hv-map-verse" aria-hidden="true">Sanguo<em>verse</em></div>
-        <div class="hv-map-heading"><div class="hv-map-seal">战</div><div><h2>六族征途</h2><p>THE CHRONO CAMPAIGN · 选择你的下一场对决</p></div><span class="hv-map-compass">✦</span></div>
+        <div class="hv-map-heading"><div class="hv-map-seal">战</div><div><h2>五族征途</h2><p>THE CHRONO CAMPAIGN · 选择你的下一场对决</p></div><span class="hv-map-compass">✦</span></div>
         <div class="hv-map-modes">
           <button type="button" class="hv-mode hv-mode-pvp" data-act="nav" data-view="lobby"><span class="hv-mode-orb" aria-hidden="true"></span><span class="hv-mode-copy"><small>真人联机 · 创建 / 加入房间</small><b>竞技大厅</b><em>JOIN THE REALM</em></span><span class="hv-mode-mark">PvP</span></button>
           <button type="button" class="hv-mode hv-mode-solo" data-act="nav" data-view="setup"><span class="hv-mode-orb" aria-hidden="true">♜</span><span class="hv-mode-copy"><small>单人演武 · 1v1 / 2v2 / 身份局</small><b>单人征战</b><em>CHOOSE YOUR HERO</em></span><span class="hv-mode-mark">Solo</span></button>
@@ -3700,7 +3697,7 @@ function hvWheelHtml(wheel) {
           <button type="button" class="hv-mode hv-mode-rl" data-act="rl" data-rl="enter"><span class="hv-mode-orb" aria-hidden="true">⧗</span><span class="hv-mode-copy"><small>Roguelike · 七层随机地图 · 15 英雄 · 3 能量卡牌战斗</small><span class="hv-mode-title-row"><b>时隙尖塔</b>${spireStarsHtml(S.user && S.user.spireClears, { variant: 'home' })}</span><em>ENTER THE SPIRE</em></span><span class="hv-mode-mark">Rogue</span></button><button type="button" class="hv-mode hv-mode-ht" data-act="ht" data-ht="enter"><span class="hv-mode-orb" aria-hidden="true">♜</span><span class="hv-mode-copy"><small>回合战略 · 五族十五英雄 · 六角行棋与军团战</small><b>宏图远征</b><em>THE GRAND CAMPAIGN</em></span><span class="hv-mode-mark">Campaign</span></button>
         </div>
         <div class="hv-map-tokens" aria-hidden="true"><span class="tk-cn">☯</span><span class="tk-eg">☥</span><span class="tk-ind">⚙</span><span class="tk-tide">◈</span><span class="tk-chrono">⧗</span><span class="tk-ember">🔥</span></div>
-        <div class="hv-map-foot"><span>六族争锋，文明在此交汇</span><button type="button" data-act="nav" data-view="rules">卷轴规则</button><button type="button" data-act="home-map-back">收起卷轴</button></div>
+        <div class="hv-map-foot"><span>五族争锋，文明在此交汇</span><button type="button" data-act="nav" data-view="rules">卷轴规则</button><button type="button" data-act="home-map-back">收起卷轴</button></div>
       </div>
       <div class="hv-rod hv-rod-bottom"><i></i><i></i></div>
     </div>
@@ -7349,7 +7346,7 @@ const ACTIONS = {
   'home-map-back': () => { S.homeStage = 'root'; render(); scrollPageToTop(); },
   'home-clan-pick': (el) => hvSwapClan(el.dataset.civ),
   'home-settings': () => openModal({ type: 'homeSettings' }),
-  'home-reshuffle': () => { S.homeWheel = null; S.homeStage = 'root'; S.homeWheelTurn = false; S.homeSelectedCiv = null; S.homeDialAngle = '0deg'; S.modal = null; render(); toast('六族轮盘已重新布置', 'success'); },
+  'home-reshuffle': () => { S.homeWheel = null; S.homeStage = 'root'; S.homeWheelTurn = false; S.homeSelectedCiv = null; S.homeDialAngle = '0deg'; S.modal = null; render(); toast('五族轮盘已重新布置', 'success'); },
   'rl': (el) => rlAction(el),
   'ht': (el) => { if (window.HTWorldApp && window.HTWorldApp.action(el)) return; HTAction(el); },
   'nav': (el) => {
