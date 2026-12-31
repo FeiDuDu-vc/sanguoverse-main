@@ -4120,3 +4120,52 @@ button.spire-star-count:hover,button.spire-star-count:focus-visible{border-color
 .summon-zone.ember-summon-zone .summon-slot,.summon-zone.ember-summon-zone .summon-token{border-color:rgba(255,138,77,.34)}
 .summon-zone.ember-summon-zone .sz-note{color:#d7b6a0}
 .summon-token.jinwei img{object-position:center 32%}
+
+
+/* Homepage art direction · five ancient realms, cinematic landmark carousel */
+.hv-home{
+  --scene-d:clamp(420px,min(42vw,58vh),560px);
+  background:
+    radial-gradient(ellipse 54% 72% at 68% 52%,rgba(214,151,73,.22),transparent 72%),
+    radial-gradient(ellipse 32% 50% at 92% 42%,rgba(25,104,122,.16),transparent 72%),
+    linear-gradient(112deg,#080a0e 0%,#17130f 48%,#090d12 100%);
+}
+.hv-home::before{
+  opacity:.48;
+  background-image:
+    radial-gradient(circle at 70% 48%,rgba(255,205,120,.11),transparent 38%),
+    repeating-linear-gradient(0deg,rgba(221,183,123,.025) 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(90deg,rgba(221,183,123,.018) 0 1px,transparent 1px 5px);
+}
+.hv-stage-wrap{position:relative;overflow:visible}
+.hv-wheel{--hv-radius:calc(var(--scene-d) / 2 + 42px);--hv-ring-r:calc(var(--scene-d) / 2 + 52px);width:min(100%,1050px);height:min(82vh,820px);min-height:590px}
+.hv-showcase{width:calc(var(--scene-d) * 1.04);height:calc(var(--scene-d) * .72);border-radius:8px !important}
+.hv-showcase-layer{border-radius:8px !important;border:3px solid #b78a4d;
+  box-shadow:0 0 0 3px #17110b,0 0 0 7px #76572f,0 0 0 10px #1e160e,0 0 0 13px #ad8950,0 18px 48px rgba(0,0,0,.7),0 0 64px rgba(255,184,86,.25),inset 0 0 48px rgba(0,0,0,.58)}
+.hv-show-vignette,.hv-show-rimlight{border-radius:6px !important}
+.hv-show-art{filter:saturate(.82) contrast(1.12) brightness(.88)}
+.hv-show-bottom{left:5%;right:5%;bottom:5%;border-radius:4px;background:linear-gradient(90deg,rgba(5,7,10,.78),rgba(5,7,10,.22));padding:12px 16px}
+.hv-faction{width:clamp(76px,7.2vw,94px);height:clamp(76px,7.2vw,94px)}
+.hv-medallion{width:100%;height:100%;border-radius:7px !important;border:2px solid #a77c45;
+  background:linear-gradient(145deg,#72512e,#29221b 58%,#0b0d11);
+  box-shadow:0 0 0 2px #090a0d,0 0 0 4px #4e3924,0 9px 22px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,231,180,.24)}
+.hv-faction:hover .hv-medallion{transform:scale(1.075);border-color:#ffe0a0;box-shadow:0 0 0 2px #090a0d,0 0 0 4px #b18a51,0 0 36px var(--hv-glow),0 10px 26px rgba(0,0,0,.6)}
+.hv-medal-emblem{font-size:29px}
+.hv-medal-name{font-size:10px}
+.hv-wheel.has-selection .hv-faction:not(.is-selected){opacity:.72;filter:saturate(.72) brightness(.78)}
+.hv-wheel.has-selection .hv-faction:not(.is-selected):hover{opacity:1;filter:none}
+.hv-wheel.has-selection .hv-showcase-layer.is-current{animation:hvLandmarkArrive .58s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hvLandmarkArrive{0%{opacity:.25;transform:scale(.94) translateY(9px);filter:brightness(.65)}65%{opacity:1;transform:scale(1.015) translateY(-2px);filter:brightness(1.12)}100%{opacity:1;transform:scale(1);filter:brightness(1)}}
+.hv-faction-inner{border-radius:6px}
+.hv-zone-art{filter:drop-shadow(0 0 16px var(--hv-glow))}
+.hv-ind-belt{stroke-dasharray:3 4;animation-duration:.85s}
+.hv-ind-gear{animation-duration:7s}
+.hv-tide-wave{animation-duration:3s}
+@media(max-width:980px){
+  .hv-home{--scene-d:100vw}
+  .hv-wheel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;min-height:0;height:auto}
+  .hv-showcase,.hv-diorama-world{display:none}
+  .hv-faction{width:auto;height:auto;min-height:128px}
+  .hv-faction>.hv-medallion{display:none}
+  .hv-faction>.hv-faction-inner{display:block}
+}
