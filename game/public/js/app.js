@@ -3625,17 +3625,22 @@ function hvShowcaseLayer(id, current) {
   const m = hvCivMeta(id);
   const heroes = (C.heroesList || []).filter(h => h.civ === id).slice(0, 3);
   const symbols = hvSymbolsFor(id);
-  return `<button type="button" class="hv-showcase-layer hv-civ-${id}${current ? ' is-current' : ''}" tabindex="-1" data-act="home-clan-pick" data-civ="${id}" style="${hvCivVars(id)}" aria-label="选择${esc(m.name)}文明">
-    <img class="hv-show-art" src="/assets/home-diorama/${id}.jpg" alt="${esc(m.name)}地标原画" draggable="false">
+  return `<div class="hv-showcase-layer hv-civ-${id} is-current" style="${hvCivVars(id)}" aria-label="${esc(m.name)}主城">
+    <div class="hv-show-scene" aria-hidden="true">
+      <span class="hv-show-sky"></span><span class="hv-show-horizon"></span>
+      <span class="hv-show-ruins"></span><span class="hv-show-ground"></span>
+      <span class="hv-show-building">${hvBuildingSvg(id)}</span>
+      <span class="hv-show-atmosphere"></span>
+      <span class="hv-show-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
     <span class="hv-show-vignette" aria-hidden="true"></span>
     <span class="hv-show-rimlight" aria-hidden="true"></span>
-    <span class="hv-show-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-    <span class="hv-show-symbols" aria-hidden="true">${symbols.map(s => `<i>${s}</i>`).join('')}</span>
     <span class="hv-show-bottom">
-      <span class="hv-show-title"><span class="hv-show-emblem">${esc(m.emblem)}</span><span class="hv-show-txt"><small>CURRENT REALM · 当前主城</small><b>${esc(m.name)}</b><em>${esc(m.tagline)}</em></span></span>
+      <span class="hv-show-title"><span class="hv-show-emblem">${esc(m.emblem)}</span><span class="hv-show-txt"><small>SELECTED REALM · 当前主城</small><b>${esc(m.name)}</b><em>${esc(m.tagline)}</em></span></span>
       <span class="hv-show-cast">${heroes.map(h => `<span class="hv-show-hero"><img src="${esc(h.avatar)}" alt="${esc(h.name)}" title="${esc(h.name)}"><small>${esc(h.name)}</small></span>`).join('')}</span>
     </span>
-  </button>`;
+    <span class="hv-show-runes" aria-hidden="true">${symbols.map(s => `<i>${s}</i>`).join('')}</span>
+  </div>`;
 }
 function hvWorldHtml(wheel, current) {
   return `<div class="hv-diorama-world" aria-hidden="true">${wheel.order.map(id => `<i class="hv-world-layer hv-civ-${id}${current === id ? ' is-current' : ''}" style="background-image:url('/assets/home-diorama/${id}.jpg')"></i>`).join('')}</div>`;
@@ -3663,16 +3668,20 @@ function hvAccountHtml(u) {
 function hvWheelHtml(wheel) {
   const selected = S.homeSelectedCiv && wheel.order.includes(S.homeSelectedCiv) ? S.homeSelectedCiv : null;
   const current = selected || wheel.order[0];
-  return `<section class="hv-stage-wrap" aria-label="五族轮盘">
-    <div class="hv-wheel ${selected ? 'has-selection' : ''}" style="--hv-dial-turn:${selected ? (S.homeDialAngle || '0deg') : '0deg'};--hv-step:${(360 / wheel.order.length).toFixed(6)}deg">
+  const currentIndex = Math.max(0, wheel.order.indexOf(current));
+  const orbiting = Array.from({ length: wheel.order.length - 1 }, (_, i) => wheel.order[(currentIndex + i + 1) % wheel.order.length]);
+  return `<section class="hv-stage-wrap" aria-label="五大阵营主城">
+    <div class="hv-wheel hv-architecture-wheel ${selected ? 'has-selection' : ''}" style="--hv-dial-turn:0deg;--hv-step:90deg">
       ${hvRuneRingHtml()}
       ${hvWorldHtml(wheel, current)}
-      <div class="hv-showcase">${wheel.order.map(id => hvShowcaseLayer(id, current === id)).join('')}</div>
-      ${wheel.order.map((id, i) => hvFactionHtml(id, (i - Math.max(0, wheel.order.indexOf(selected)) + wheel.order.length) % wheel.order.length, selected === id)).join('')}
+      <div class="hv-showcase">${hvShowcaseLayer(current, true)}</div>
+      ${orbiting.map((id, i) => hvFactionHtml(id, i, false)).join('')}
+      <div class="hv-wheel-orbit" aria-hidden="true"><span></span></div>
     </div>
-    <div class="hv-wheel-hint">${selected ? `✦ 已锁定 ${esc(hvCivMeta(selected).name)} · 点击其他符文可切换 · 按「开始」进入征途` : '悬停预览 · 点击阵营符文切换中央主城 · 其余阵营顺时针轮转'}</div>
+    <div class="hv-wheel-hint">${selected ? `✦ 当前主城：${esc(hvCivMeta(selected).name)} · 点击其他阵营建筑切换` : '五大阵营 · 悬停建筑查看 · 点击建筑切换中央主城'}</div>
   </section>`;
-}function hvMapHtml(firstGuide = !(S.user && S.user.tutorialDone)) {
+}
+function hvMapHtml(firstGuide = !(S.user && S.user.tutorialDone)) {
   return `<main class="hv-map-stage ${firstGuide ? 'is-first-guide' : ''}">
     ${firstGuide ? '<div class="hv-guide-callout" role="note"><span class="hv-guide-arrow" aria-hidden="true">↗</span><span><b>第一次来到五族征途</b><small>其他选项暂未解锁 · 请先点右上角「新手教程」</small></span></div>' : ''}
     <div class="hv-map-topline"><button type="button" class="hv-map-back" data-act="home-map-back">← 返回五族轮盘</button><span>战略卷轴 · 选择出征方式</span><button type="button" class="hv-map-back hv-map-tutorial" data-act="open-tutorial">✦ 新手教程</button></div>
