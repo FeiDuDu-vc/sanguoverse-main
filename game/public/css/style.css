@@ -4169,3 +4169,120 @@ button.spire-star-count:hover,button.spire-star-count:focus-visible{border-color
   .hv-faction>.hv-medallion{display:none}
   .hv-faction>.hv-faction-inner{display:block}
 }
+
+
+/* ==========================================================================
+   Sanguoverse homepage — five architectural realms
+   Replaces the old square-token wheel with one central landmark + four orbiting
+   faction landmarks. Existing navigation/actions remain unchanged.
+   ========================================================================== */
+.hv-wheel.hv-architecture-wheel{
+  --scene-d:clamp(430px,min(43vw,58vh),570px);
+  --hv-radius:clamp(292px,26vw,350px);
+  height:min(84vh,840px);min-height:620px;width:min(100%,1080px);
+}
+.hv-architecture-wheel .hv-diorama-world{
+  inset:-8%;border-radius:50%!important;filter:blur(11px) brightness(.32) saturate(.82);
+  -webkit-mask-image:radial-gradient(circle,transparent 0 28%,#000 49% 100%);
+  mask-image:radial-gradient(circle,transparent 0 28%,#000 49% 100%);
+}
+.hv-architecture-wheel .hv-wheel-orbit{
+  display:block;position:absolute;left:50%;top:50%;width:calc(var(--scene-d) + 120px);
+  aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%!important;z-index:1;
+  border:1px solid rgba(222,184,119,.54);
+  background:radial-gradient(circle,transparent 0 57%,rgba(217,171,97,.075) 58%,transparent 59% 100%);
+  box-shadow:0 0 0 5px rgba(13,10,8,.78),0 0 0 7px rgba(194,151,88,.36),0 0 44px rgba(225,173,94,.12),inset 0 0 48px rgba(0,0,0,.48);
+  pointer-events:none;
+}
+.hv-architecture-wheel .hv-wheel-orbit::before{inset:-17px;border:1px dashed rgba(231,194,129,.38);animation:hvOrbitSpin 100s linear infinite}
+.hv-architecture-wheel .hv-wheel-orbit::after{inset:9%;border:1px solid rgba(231,194,129,.16)}
+.hv-architecture-wheel .hv-showcase{
+  width:var(--scene-d);height:var(--scene-d);z-index:4;pointer-events:none;
+}
+.hv-architecture-wheel .hv-showcase-layer{
+  display:block;opacity:1;visibility:visible;pointer-events:none;inset:0;width:100%;height:100%;
+  overflow:hidden;border-radius:50%!important;border:3px solid #c49a5d;
+  background:#15120e;
+  box-shadow:0 0 0 4px #090a0d,0 0 0 8px #6c4d2b,0 0 0 12px #17110b,0 0 0 16px #a17a45,0 0 0 21px rgba(40,27,14,.9),0 0 45px rgba(255,188,94,.24),0 24px 56px rgba(0,0,0,.72),inset 0 0 48px rgba(0,0,0,.6);
+}
+.hv-show-scene{position:absolute;inset:0;overflow:hidden;border-radius:50%;isolation:isolate;background:radial-gradient(ellipse at 50% 42%,var(--hv-glow-soft),transparent 58%),linear-gradient(180deg,#191b20 0%,var(--hv-deep) 58%,#090c10 100%)}
+.hv-show-sky{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 32%,var(--hv-glow) 0,transparent 46%),linear-gradient(180deg,rgba(7,9,14,.08),rgba(4,6,10,.4))}
+.hv-show-horizon{position:absolute;left:-8%;right:-8%;bottom:19%;height:27%;background:linear-gradient(180deg,transparent,rgba(4,7,10,.78)),repeating-linear-gradient(90deg,transparent 0 12%,rgba(218,174,105,.08) 12.2% 12.5%,transparent 12.8% 25%);filter:blur(2px)}
+.hv-show-ruins{position:absolute;left:3%;right:3%;bottom:16%;height:30%;opacity:.52;background:linear-gradient(160deg,transparent 0 20%,rgba(12,12,13,.8) 21% 35%,transparent 36%),linear-gradient(20deg,transparent 0 58%,rgba(8,10,12,.9) 59% 78%,transparent 79%);clip-path:polygon(0 72%,8% 48%,17% 68%,23% 28%,31% 60%,43% 42%,53% 66%,66% 32%,76% 59%,88% 24%,100% 57%,100% 100%,0 100%)}
+.hv-show-ground{position:absolute;left:-5%;right:-5%;bottom:0;height:31%;background:radial-gradient(ellipse at 50% 0%,var(--hv-glow-soft),transparent 62%),linear-gradient(180deg,rgba(8,9,10,.08),rgba(5,7,9,.92));clip-path:polygon(0 27%,18% 8%,35% 21%,50% 0,68% 20%,84% 6%,100% 28%,100% 100%,0 100%)}
+.hv-show-building{position:absolute;left:7%;right:7%;top:13%;height:66%;display:flex;align-items:center;justify-content:center;z-index:2;filter:drop-shadow(0 14px 12px rgba(0,0,0,.62)) drop-shadow(0 0 18px var(--hv-glow));}
+.hv-show-building svg{width:100%;height:100%;overflow:visible;image-rendering:pixelated}
+.hv-show-atmosphere{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(180deg,rgba(255,224,166,.08),transparent 32% 70%,rgba(0,0,0,.32));mix-blend-mode:screen}
+.hv-showcase-layer .hv-show-vignette{z-index:4;border-radius:50%!important;background:radial-gradient(ellipse at 50% 38%,transparent 28%,rgba(3,5,8,.12) 58%,rgba(2,3,5,.75) 100%),linear-gradient(180deg,rgba(3,5,8,.15),transparent 35%,rgba(2,4,7,.78) 100%)}
+.hv-showcase-layer .hv-show-rimlight{z-index:5;border-radius:50%!important;box-shadow:inset 0 0 0 2px rgba(255,225,170,.18),inset 0 0 65px rgba(0,0,0,.42)}
+.hv-showcase-layer .hv-show-bottom{z-index:7;left:13%;right:13%;bottom:11%;padding:11px 15px;border:1px solid rgba(224,187,126,.35);border-radius:3px;background:linear-gradient(90deg,rgba(7,8,10,.86),rgba(7,8,10,.52));box-shadow:0 6px 22px rgba(0,0,0,.36);backdrop-filter:blur(3px)}
+.hv-showcase-layer .hv-show-title{gap:10px}
+.hv-showcase-layer .hv-show-title b{font-size:clamp(19px,1.8vw,26px);letter-spacing:.12em}
+.hv-showcase-layer .hv-show-title em{font-size:10px;color:#d2c4a7}
+.hv-show-runes{position:absolute;right:15%;top:15%;z-index:7;display:flex;gap:9px;color:var(--hv-accent);font-size:14px;text-shadow:0 0 12px var(--hv-glow);opacity:.82}
+.hv-show-runes i{font-style:normal;animation:hvRuneFloat 4s ease-in-out infinite alternate}
+.hv-show-runes i:nth-child(2){animation-delay:-1.2s}.hv-show-runes i:nth-child(3){animation-delay:-2.3s}
+@keyframes hvRuneFloat{from{transform:translateY(3px);opacity:.42}to{transform:translateY(-5px);opacity:1}}
+.hv-show-particles{position:absolute;inset:0;z-index:6;overflow:hidden;border-radius:50%;pointer-events:none}
+.hv-show-particles i{position:absolute;bottom:12%;width:3px;height:3px;border-radius:50%;background:#ffe2a3;box-shadow:0 0 12px var(--hv-accent);animation:hvRealmEmber 6s linear infinite}
+.hv-show-particles i:nth-child(1){left:17%;animation-delay:-.5s}.hv-show-particles i:nth-child(2){left:29%;animation-delay:-3s}
+.hv-show-particles i:nth-child(3){left:44%;animation-delay:-1.8s}.hv-show-particles i:nth-child(4){left:58%;animation-delay:-4.2s}
+.hv-show-particles i:nth-child(5){left:72%;animation-delay:-2.6s}.hv-show-particles i:nth-child(6){left:83%;animation-delay:-5s}
+.hv-show-particles i:nth-child(7){left:37%;animation-delay:-4.7s}.hv-show-particles i:nth-child(8){left:65%;animation-delay:-1.1s}
+@keyframes hvRealmEmber{0%{transform:translate3d(0,0,0) scale(.6);opacity:0}18%{opacity:.8}100%{transform:translate3d(12px,-150px,0) scale(1.3);opacity:0}}
+
+/* Four unselected faction landmarks orbit clockwise around the central realm. */
+.hv-architecture-wheel .hv-faction{
+  display:block;left:50%;top:50%;width:clamp(158px,14vw,188px);height:clamp(132px,13vh,154px);
+  z-index:8;transform-origin:50% 50%;
+  transform:translate(-50%,-50%) rotate(calc(var(--i) * 90deg)) translateY(calc(var(--hv-radius) * -1)) rotate(calc(var(--i) * -90deg));
+  transition:filter .28s ease,opacity .28s ease;
+}
+.hv-architecture-wheel .hv-faction-inner{
+  min-height:100%;height:100%;padding:0;overflow:hidden;border:1px solid rgba(217,177,112,.65);border-radius:4px;
+  background:linear-gradient(160deg,rgba(28,24,19,.96),rgba(6,8,12,.97));box-shadow:0 0 0 3px rgba(9,8,7,.82),0 0 0 4px rgba(206,163,96,.32),0 12px 25px rgba(0,0,0,.55),inset 0 0 24px rgba(0,0,0,.5);
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease,border-color .28s ease;
+}
+.hv-architecture-wheel .hv-medallion{display:none!important}
+.hv-architecture-wheel .hv-zone-map{opacity:.22}
+.hv-architecture-wheel .hv-zone-art{right:-5%;bottom:13%;width:110%;height:76%;opacity:.92;filter:drop-shadow(0 4px 10px rgba(0,0,0,.72)) drop-shadow(0 0 10px var(--hv-glow))}
+.hv-architecture-wheel .hv-zone-copy{position:absolute;left:0;right:0;bottom:0;z-index:5;min-height:34%;padding:8px 10px;background:linear-gradient(180deg,transparent,rgba(4,5,7,.96) 34%);align-items:flex-end}
+.hv-architecture-wheel .hv-zone-emblem{font-size:18px}
+.hv-architecture-wheel .hv-zone-copy b{font-size:clamp(13px,1.1vw,16px);letter-spacing:.08em}
+.hv-architecture-wheel .hv-zone-copy small{font-size:8px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-architecture-wheel .hv-zone-cast{display:none}
+.hv-architecture-wheel .hv-faction-symbols{top:8px;right:9px;font-size:10px;text-shadow:0 1px 5px #000}
+.hv-architecture-wheel .hv-zone-hint{right:8px;bottom:auto;top:8px;padding:3px 6px;background:rgba(5,6,8,.72);border:1px solid var(--hv-glow);font-size:8px}
+.hv-architecture-wheel .hv-faction:hover{z-index:20;filter:brightness(1.15) saturate(1.12)}
+.hv-architecture-wheel .hv-faction:hover .hv-faction-inner{
+  transform:scale(1.075);border-color:#ffe0a0;
+  box-shadow:0 0 0 3px rgba(9,8,7,.85),0 0 0 5px #b98e51,0 0 34px var(--hv-glow),0 16px 34px rgba(0,0,0,.68),inset 0 0 28px var(--hv-glow-soft);
+}
+.hv-architecture-wheel .hv-faction:hover .hv-zone-art{opacity:1}
+.hv-architecture-wheel .hv-faction:hover .hv-zone-hint{opacity:1;transform:none}
+.hv-architecture-wheel .hv-wheel-hint{letter-spacing:.12em;color:#c9b58f;text-shadow:0 2px 8px #000}
+.hv-ind-belt{animation:hvBeltFlow .65s linear infinite!important;stroke-dasharray:4 6}
+@keyframes hvBeltFlow{to{stroke-dashoffset:-20}}
+.hv-ind-gear{animation:hvGearDrive 8s linear infinite!important}
+.hv-gear-small{animation-direction:reverse!important}
+@keyframes hvGearDrive{to{transform:rotate(360deg)}}
+.hv-tide-wave{animation:hvWaveTravel 3.2s ease-in-out infinite alternate!important}
+.hv-w2{animation-delay:-1.6s!important}
+@keyframes hvWaveTravel{from{transform:translateX(-8px);opacity:.28}to{transform:translateX(10px);opacity:.9}}
+.hv-cn-cloud{animation:hvCloudTravel 18s ease-in-out infinite alternate}
+@keyframes hvCloudTravel{from{transform:translateX(-8px)}to{transform:translateX(9px)}}
+.hv-chrono-orbit{transform-box:fill-box;transform-origin:center;animation:hvOrbitSpin 26s linear infinite}
+.hv-architecture-wheel .hv-showcase-layer.is-current{animation:hvLandmarkArrive .65s cubic-bezier(.2,.8,.2,1) both}
+@media(max-width:980px){
+  .hv-wheel.hv-architecture-wheel{display:block;width:100%;height:auto;min-height:0;padding:0 0 20px}
+  .hv-architecture-wheel .hv-showcase{position:relative;left:auto;top:auto;transform:none;width:min(78vw,520px);height:min(78vw,520px);margin:20px auto 34px}
+  .hv-architecture-wheel .hv-wheel-orbit{display:none}
+  .hv-architecture-wheel .hv-faction{position:relative;left:auto;top:auto;width:calc(50% - 7px);height:142px;min-height:0;display:inline-block;margin:5px 3px;transform:none!important;vertical-align:top}
+  .hv-architecture-wheel .hv-faction-inner{height:100%;min-height:0}
+  .hv-architecture-wheel .hv-showcase-layer .hv-show-bottom{left:8%;right:8%;bottom:9%;padding:8px}
+  .hv-architecture-wheel .hv-show-cast{display:none}
+  .hv-architecture-wheel .hv-show-title b{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hv-architecture-wheel *, .hv-architecture-wheel *::before,.hv-architecture-wheel *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
